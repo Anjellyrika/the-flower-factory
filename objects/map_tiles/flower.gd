@@ -24,6 +24,7 @@ func accepts_water(_water_direction: Vector2i) -> bool:
 # watered flowers stay in bloom
 func set_watered(value: bool) -> void:
 	super.set_watered(value)
+	animated_sprite.self_modulate = Color.WHITE
 	if value and not is_bloomed:
 		is_bloomed = true
 		animated_sprite.play("bloom")
