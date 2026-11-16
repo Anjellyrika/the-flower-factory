@@ -1,4 +1,7 @@
 ~ start
+
+do SfxPlayer.play_random_bark()
+
 Diwa: Woof? I swear I smell someone coming… 
 
 Cat?: Meow? Is anyone here?
@@ -34,6 +37,8 @@ Julia: Okay then. See you around then, doggy. Good luck with work.
 Diwa: See… you?
 
 Diwa: …
+
+do SfxPlayer.play_random_bark()
 
 Diwa: … Did they really just call me doggy and leave? I have a name you know! ^^;
 

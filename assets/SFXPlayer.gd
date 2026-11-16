@@ -6,6 +6,14 @@ const DOG_WALKING_SOUNDS: Array[AudioStream] = [
 	preload("res://assets/sounds/move2.wav"),
 	preload("res://assets/sounds/move3.wav"),
 ]
+const DOG_BARKING_SOUNDS: Array[AudioStream] = [
+	preload("res://assets/sounds/woof1.mp3"),
+	preload("res://assets/sounds/woof2.mp3"),
+	preload("res://assets/sounds/woof3.mp3"),
+	preload("res://assets/sounds/arf1.mp3"),
+	preload("res://assets/sounds/arf2.mp3"),
+	preload("res://assets/sounds/arf3.mp3"),
+]
 
 var _sprinkler_sfx_players: Array[AudioStreamPlayer2D] = []
 var _dog_walk_sfx_player: AudioStreamPlayer
@@ -48,6 +56,10 @@ func stop_sprinkler(player: AudioStreamPlayer2D) -> void:
 	player.stop()
 	_update_sprinkler_sounds()
 
+
+func play_random_bark() -> void:
+	play(DOG_BARKING_SOUNDS.pick_random())
+	
 
 func _update_sprinkler_sounds() -> void:
 	for index in range(_sprinkler_sfx_players.size()):

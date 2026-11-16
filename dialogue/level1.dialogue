@@ -1,4 +1,7 @@
 ~ start
+
+do SfxPlayer.play_random_bark()
+
 Diwa: I can move around with the Arrow Keys (←↑↓→), and interact with objects with the E key.
 
 Diwa: I think I can interact with lots of things, but for now…
@@ -23,6 +26,8 @@ Diwa: Please, hang in there, flower…
 ~ interact_hose
 #(When interacting with a hose)
 
+do SfxPlayer.play_random_bark()
+
 Diwa: Hmm… I can turn this handle, but I’m not sure what it does.
 
 Diwa: I did see Gramps send water to these things though. Maybe it does something to the water flow?
@@ -42,6 +47,8 @@ Diwa: Though I think I need to supply it with water first.
 
 ~ interact_wheelbarrow
 #(When interacting with a wheelbarrow)
+
+do SfxPlayer.play_random_bark()
 
 Diwa: Woof, this is really heavy… I can push it around to rotate it though, thankfully.
 
@@ -63,6 +70,8 @@ Diwa: I’ll have to find a way around this rock, somehow.
 ~ level1_complete
 #(After dawg revitalizes the flower)
 
+do SfxPlayer.play_random_bark()
+
 Diwa: It… It worked! Phew…
 
 Diwa: I’m glad I was able to save you, pink flower.
@@ -77,6 +86,9 @@ Diwa: Just like Gramps did… I’ll find a way to help everyone. Little by litt
 => END
 
 ~ bonus_dialogue
+
+do SfxPlayer.play_random_bark()
+
 Diwa: Hmm? 
 
 Diwa: …
