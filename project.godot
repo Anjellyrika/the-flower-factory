@@ -20,6 +20,7 @@ config/icon="res://icon.svg"
 AnimalFriends="*uid://h4ao0t5hhl47"
 DialogueManager="*uid://c3rodes2l3gxb"
 SfxPlayer="*uid://daoifqasekmdi"
+TutorialState="*res://tutorial_state.gd"
 
 [dialogue_manager]
 

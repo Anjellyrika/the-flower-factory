@@ -8,12 +8,11 @@ const HOSE_DOWN: AudioStream = preload("res://assets/sounds/hose_down_trimmed.wa
 const DIRECTION_FRAMES: SpriteFrames = preload("res://objects/channels/hose_frames.tres")
 
 @export_range(2, 4, 1) var distance := 2
+@export var play_tutorial: bool = false
 
 @onready var pressure_label: Label = $PressureLabel
 @onready var sfx: AudioStreamPlayer2D = $SFX
 @onready var sprite: AnimatedSprite2D = $AnimatedSprite2D
-
-var tutorial_done = false
 
 func _ready() -> void:
 	pressure_label.text = str(distance - 1)
@@ -22,13 +21,12 @@ func _ready() -> void:
 
 
 func interact() -> void:
-	if tutorial_done == true:
-		adjust_pressure()
+	if play_tutorial and not TutorialState.hose_done:
+		DialogueManager.show_dialogue_balloon(load("res://dialogue/level1.dialogue"), "interact_hose")
+		await DialogueManager.dialogue_ended
+		TutorialState.hose_done = true
 		return
-	DialogueManager.show_dialogue_balloon(load("res://dialogue/level1.dialogue"), "interact_hose")
-	await DialogueManager.dialogue_ended
 	adjust_pressure()
-	tutorial_done = true
 
 
 func get_targets() -> Array[Vector2i]:

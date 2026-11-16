@@ -43,14 +43,17 @@ position = Vector2(224, 96)
 position = Vector2(224, 160)
 rotation = 1.5707964
 distance = 3
+play_tutorial = true
 
 [node name="Hose2" parent="Objects" unique_id=333892211 instance=ExtResource("5_mxc8w")]
 position = Vector2(224, 288)
 distance = 4
+play_tutorial = true
 
 [node name="Wheelbarrow1" parent="Objects" unique_id=924564302 instance=ExtResource("4_5b03i")]
 position = Vector2(160, 96)
 rotation = 1.5707964
+play_tutorial = true
 
 [node name="MapBoundary" type="StaticBody2D" parent="." unique_id=296073403]
 collision_mask = 0
