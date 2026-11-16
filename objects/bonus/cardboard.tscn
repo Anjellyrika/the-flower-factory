@@ -2,14 +2,22 @@
 
 [ext_resource type="Script" uid="uid://2iu6rjcideko" path="res://objects/bonus/cardboard.gd" id="1_xmpgt"]
 [ext_resource type="PackedScene" uid="uid://b5so716xesyfw" path="res://entity/cat.tscn" id="2_p1ifu"]
-[ext_resource type="Texture2D" uid="uid://4q335xxs2p" path="res://icon.svg" id="2_qfq8c"]
+[ext_resource type="Texture2D" uid="uid://b02ixlptnjyxa" path="res://assets/art/box-sprites.png" id="2_qfq8c"]
 [ext_resource type="PackedScene" uid="uid://6d207b11a6c7" path="res://objects/interaction_area.tscn" id="3_p1ifu"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fixed"]
+atlas = ExtResource("2_qfq8c")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_upturned"]
+atlas = ExtResource("2_qfq8c")
+region = Rect2(64, 0, 64, 64)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_y00b8"]
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("2_qfq8c")
+"texture": SubResource("AtlasTexture_fixed")
 }],
 "loop": 1,
 "name": &"fixed",
@@ -17,7 +25,7 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("2_qfq8c")
+"texture": SubResource("AtlasTexture_upturned")
 }],
 "loop": 1,
 "name": &"upturned",
@@ -29,9 +37,6 @@ script = ExtResource("1_xmpgt")
 unlocked_animal = ExtResource("2_p1ifu")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2062436897]
-modulate = Color(0.29263088, 0.7604947, 0.43057507, 1)
-rotation = 3.1415927
-scale = Vector2(0.5, 0.5)
 sprite_frames = SubResource("SpriteFrames_y00b8")
 animation = &"fixed"
 
