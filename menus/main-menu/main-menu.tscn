@@ -1,37 +1,25 @@
 [gd_scene format=3 uid="uid://bj702en8o0tkh"]
 
 [ext_resource type="Script" uid="uid://cohkbxhcxa816" path="res://menus/main-menu/main_menu.gd" id="1_xvipi"]
-[ext_resource type="FontFile" uid="uid://d1qyba6gyum8v" path="res://assets/fonts/Signika-Bold.ttf" id="2_esdj6"]
+[ext_resource type="Texture2D" uid="uid://cf72m33oo26dq" path="res://assets/art/main-menu.png" id="2_oaq0h"]
 [ext_resource type="FontFile" uid="uid://cgaho5dnn17cy" path="res://assets/fonts/Quicksand-VariableFont_wght.ttf" id="3_oaq0h"]
 [ext_resource type="AudioStream" uid="uid://c5ap8c2so8h24" path="res://assets/sounds/bells.wav" id="4_esdj6"]
-
-[sub_resource type="LabelSettings" id="LabelSettings_y00b8"]
-line_spacing = -32.0
-font = ExtResource("2_esdj6")
-font_size = 96
+[ext_resource type="BitMap" uid="uid://c5pbto5506i5a" path="res://assets/art/masks/play.jpg" id="5_oaq0h"]
+[ext_resource type="BitMap" uid="uid://dew863twvv6pa" path="res://assets/art/masks/quit.jpg" id="6_1xoqa"]
 
 [node name="MainMenu" type="Control" unique_id=2034090432]
 layout_mode = 3
 anchors_preset = 0
 script = ExtResource("1_xvipi")
 
-[node name="ColorRect" type="ColorRect" parent="." unique_id=1138259502]
+[node name="PNG" type="TextureRect" parent="." unique_id=1361389384]
 layout_mode = 0
-offset_right = 962.0
-offset_bottom = 642.0
-color = Color(0.49019608, 0.8509804, 0.6039216, 1)
-
-[node name="Label" type="Label" parent="." unique_id=1667003560]
-layout_mode = 0
-offset_left = 46.0
-offset_top = 64.0
-offset_right = 841.0
-offset_bottom = 307.0
-text = "The Flower Factory
-Must Grow"
-label_settings = SubResource("LabelSettings_y00b8")
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("2_oaq0h")
 
 [node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1463657387]
+visible = false
 layout_mode = 0
 offset_left = 51.0
 offset_top = 352.0
@@ -55,5 +43,27 @@ text = "Quit"
 stream = ExtResource("4_esdj6")
 volume_db = -5.0
 
-[connection signal="pressed" from="VBoxContainer/Play" to="." method="_on_play_pressed"]
-[connection signal="pressed" from="VBoxContainer/Quit" to="." method="_on_quit_pressed"]
+[node name="Play" type="TextureButton" parent="." unique_id=343363088]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 277.0
+offset_right = 290.0
+offset_bottom = 387.0
+mouse_default_cursor_shape = 2
+texture_click_mask = ExtResource("5_oaq0h")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Quit" type="TextureButton" parent="." unique_id=1231771739]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 419.0
+offset_right = 290.0
+offset_bottom = 529.0
+mouse_default_cursor_shape = 2
+texture_click_mask = ExtResource("6_1xoqa")
+ignore_texture_size = true
+stretch_mode = 0
+
+[connection signal="pressed" from="Play" to="." method="_on_play_pressed"]
+[connection signal="pressed" from="Quit" to="." method="_on_quit_pressed"]
