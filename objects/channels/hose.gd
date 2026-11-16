@@ -13,11 +13,15 @@ const DIRECTION_FRAMES: SpriteFrames = preload("res://objects/channels/hose_fram
 @onready var pressure_label: Label = $PressureLabel
 @onready var sfx: AudioStreamPlayer2D = $SFX
 @onready var sprite: AnimatedSprite2D = $AnimatedSprite2D
+@onready var trajectory: Line2D = $Trajectory
 
 func _ready() -> void:
 	pressure_label.text = str(distance - 1)
 	sprite.sprite_frames = DIRECTION_FRAMES
 	_update_sprite()
+	_update_trajectory()
+	flow_ready.connect(_update_trajectory_visibility)
+	_update_trajectory_visibility()
 
 
 func interact() -> void:
@@ -37,10 +41,20 @@ func can_supply(_target: Channel) -> bool:
 	return true
 
 
+func set_watered(value: bool) -> void:
+	super.set_watered(value)
+	_update_trajectory_visibility()
+
+
+func _update_trajectory_visibility() -> void:
+	trajectory.visible = can_flow
+
+
 func adjust_pressure() -> void:
 	distance = 2 if distance == 4 else distance + 1
 	pressure_label.text = str(distance - 1)
 	_update_sprite()
+	_update_trajectory()
 	sfx.stream = HOSE_UP if distance == 4 else HOSE_DOWN
 	sfx.play()
 	changed.emit()
@@ -58,3 +72,18 @@ func _update_sprite() -> void:
 		Vector2i.DOWN:
 			sprite.animation = &"down"
 	sprite.frame = 4 - distance
+
+
+func _update_trajectory() -> void:
+	trajectory.rotation = -rotation
+	trajectory.clear_points()
+
+	var direction := Vector2(get_output_direction())
+	var target := direction * distance * 64.0
+	var height := 48.0 if direction.x != 0 else 0.0
+
+	for i in range(21):
+		var t := i / 20.0
+		var point := target * t
+		point.y -= 4.0 * height * t * (1.0 - t)
+		trajectory.add_point(point)
