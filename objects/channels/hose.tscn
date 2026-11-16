@@ -18,6 +18,7 @@ frame = 2
 [node name="InteractionArea" parent="." unique_id=181662296 instance=ExtResource("3_interaction")]
 
 [node name="PressureLabel" type="Label" parent="." unique_id=1356914213]
+visible = false
 offset_left = 2.0
 offset_top = 10.0
 offset_right = 42.0
