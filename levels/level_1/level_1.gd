@@ -2,7 +2,6 @@ extends Node2D
 
 
 func _ready() -> void:
-	SfxPlayer.play(preload("res://assets/sounds/dreaming of a better tomorrow.mp3"), -10)
 	DialogueManager.show_dialogue_balloon(load("res://dialogue/level1.dialogue"), "start")
 
 
