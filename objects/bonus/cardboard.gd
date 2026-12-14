@@ -9,5 +9,7 @@ func interact() -> void:
 	if (sprite_state.animation == 'fixed'):
 		return
 	sprite_state.play("fixed")
-	sprite_state.rotation = 0.0 # TODO: Remove when finalized assets
+	DialogueManager.show_dialogue_balloon(load("res://dialogue/level1.dialogue"), "bonus_dialogue")
+	await DialogueManager.dialogue_ended
 	bonus_unlocked.emit()
+	

@@ -8,27 +8,29 @@ const HOSE_DOWN: AudioStream = preload("res://assets/sounds/hose_down_trimmed.wa
 const DIRECTION_FRAMES: SpriteFrames = preload("res://objects/channels/hose_frames.tres")
 
 @export_range(2, 4, 1) var distance := 2
+@export var play_tutorial: bool = false
 
 @onready var pressure_label: Label = $PressureLabel
 @onready var sfx: AudioStreamPlayer2D = $SFX
 @onready var sprite: AnimatedSprite2D = $AnimatedSprite2D
-
-var tutorial_done = false
+@onready var trajectory: Line2D = $Trajectory
 
 func _ready() -> void:
 	pressure_label.text = str(distance - 1)
 	sprite.sprite_frames = DIRECTION_FRAMES
 	_update_sprite()
+	_update_trajectory()
+	flow_ready.connect(_update_trajectory_visibility)
+	_update_trajectory_visibility()
 
 
 func interact() -> void:
-	if tutorial_done == true:
-		adjust_pressure()
+	if play_tutorial and not TutorialState.hose_done:
+		DialogueManager.show_dialogue_balloon(load("res://dialogue/level1.dialogue"), "interact_hose")
+		await DialogueManager.dialogue_ended
+		TutorialState.hose_done = true
 		return
-	DialogueManager.show_dialogue_balloon(load("res://dialogue/level1.dialogue"), "interact_hose")
-	await DialogueManager.dialogue_ended
 	adjust_pressure()
-	tutorial_done = true
 
 
 func get_targets() -> Array[Vector2i]:
@@ -39,10 +41,20 @@ func can_supply(_target: Channel) -> bool:
 	return true
 
 
+func set_watered(value: bool) -> void:
+	super.set_watered(value)
+	_update_trajectory_visibility()
+
+
+func _update_trajectory_visibility() -> void:
+	trajectory.visible = can_flow
+
+
 func adjust_pressure() -> void:
 	distance = 2 if distance == 4 else distance + 1
 	pressure_label.text = str(distance - 1)
 	_update_sprite()
+	_update_trajectory()
 	sfx.stream = HOSE_UP if distance == 4 else HOSE_DOWN
 	sfx.play()
 	changed.emit()
@@ -60,3 +72,18 @@ func _update_sprite() -> void:
 		Vector2i.DOWN:
 			sprite.animation = &"down"
 	sprite.frame = 4 - distance
+
+
+func _update_trajectory() -> void:
+	trajectory.rotation = -rotation
+	trajectory.clear_points()
+
+	var direction := Vector2(get_output_direction())
+	var target := direction * distance * 64.0
+	var height := 48.0 if direction.x != 0 else 0.0
+
+	for i in range(21):
+		var t := i / 20.0
+		var point := target * t
+		point.y -= 4.0 * height * t * (1.0 - t)
+		trajectory.add_point(point)

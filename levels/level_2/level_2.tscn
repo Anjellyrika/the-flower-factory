@@ -55,11 +55,11 @@ position = Vector2(480, 352)
 collision_mask = 0
 
 [node name="Top" type="CollisionShape2D" parent="MapBoundary" unique_id=1691770713]
-position = Vector2(480, -32)
+position = Vector2(480, 160)
 shape = SubResource("RectangleShape2D_ubkp0")
 
 [node name="Bottom" type="CollisionShape2D" parent="MapBoundary" unique_id=959863975]
-position = Vector2(480, 672)
+position = Vector2(480, 654)
 shape = SubResource("RectangleShape2D_ubkp0")
 
 [node name="Left" type="CollisionShape2D" parent="MapBoundary" unique_id=1210471931]
@@ -67,7 +67,7 @@ position = Vector2(-32, 352)
 shape = SubResource("RectangleShape2D_un0ug")
 
 [node name="Right" type="CollisionShape2D" parent="MapBoundary" unique_id=1431583878]
-position = Vector2(992, 352)
+position = Vector2(672, 352)
 shape = SubResource("RectangleShape2D_un0ug")
 
 [node name="Player" parent="." unique_id=574021666 instance=ExtResource("5_0butd")]
@@ -79,15 +79,18 @@ objects_layer = NodePath("../Objects")
 ground_layer = NodePath("../Grass")
 
 [node name="Continue" type="Button" parent="WaterSystem" unique_id=771147514]
-visible = false
-offset_left = 543.0
-offset_top = 481.0
-offset_right = 922.0
-offset_bottom = 579.0
+offset_left = 226.0
+offset_top = 509.0
+offset_right = 620.0
+offset_bottom = 607.0
 theme_override_font_sizes/font_size = 32
 disabled = true
 text = "You watered the flowers!
 Click to Continue."
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=738558814]
+position = Vector2(319, 406)
+zoom = Vector2(1.5, 1.5)
 
 [connection signal="bonus_unlocked" from="Objects/Cardboard" to="." method="_on_cardboard_bonus_unlocked"]
 [connection signal="pressed" from="WaterSystem/Continue" to="." method="_on_continue_pressed"]

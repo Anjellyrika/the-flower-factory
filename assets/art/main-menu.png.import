@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://din3uegf1xy7"
-path="res://.godot/imported/sprinkler.png-b6baecd5b10b3c7c25991ebe88d6a10b.ctex"
+uid="uid://cf72m33oo26dq"
+path="res://.godot/imported/main-menu.png-8ff2961befb2ed70a4c0c49f8c61b354.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprinkler.png"
-dest_files=["res://.godot/imported/sprinkler.png-b6baecd5b10b3c7c25991ebe88d6a10b.ctex"]
+source_file="res://assets/art/main-menu.png"
+dest_files=["res://.godot/imported/main-menu.png-8ff2961befb2ed70a4c0c49f8c61b354.ctex"]
 
 [params]
 

@@ -137,6 +137,8 @@ Elderly Man: But look at you, so bright and full of vigor. What spirit!
 
 Elderly Man: For that, I think I'll call you Diwa. 
 
+do get_tree().current_scene.tween_background_color(Color(0.4, 0.65, 0.9, 1.0))
+
 Diwa: …
 
 Diwa: Bark!
@@ -202,6 +204,8 @@ Diwa: But for once… One of his trips would take longer than usual.
 Diwa: At first, I thought it was a week-long trip out. But then came another week without Gramps.
 
 Diwa: …
+
+do get_tree().current_scene.tween_background_color(Color(0.2, 0.23529412, 0.45882353, 1.0))
 
 Diwa: And then, a third week without Gramps.
 

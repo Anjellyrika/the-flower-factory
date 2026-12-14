@@ -1,0 +1,16 @@
+[remap]
+
+importer="bitmap"
+type="BitMap"
+uid="uid://dew863twvv6pa"
+path="res://.godot/imported/quit.jpg-b66f56dfdde7eb7913c6bf8b8144d280.res"
+
+[deps]
+
+source_file="res://assets/art/masks/quit.jpg"
+dest_files=["res://.godot/imported/quit.jpg-b66f56dfdde7eb7913c6bf8b8144d280.res"]
+
+[params]
+
+create_from=0
+threshold=0.5

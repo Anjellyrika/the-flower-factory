@@ -5,10 +5,10 @@ extends Channel
 
 const DIRECTION_FRAMES: SpriteFrames = preload("res://objects/channels/wheelbarrow_frames.tres")
 
+@export var play_tutorial: bool = false
+
 @onready var sprite: AnimatedSprite2D = $AnimatedSprite2D
 @onready var sfx_player: AudioStreamPlayer2D = $SFX
-
-var tutorial_done = false
 
 func _ready() -> void:
 	sprite.sprite_frames = DIRECTION_FRAMES
@@ -16,15 +16,13 @@ func _ready() -> void:
 
 
 func interact() -> void:
-	if tutorial_done == true:
-		rotate_clockwise()
-		sfx_player.play()
+	if play_tutorial and not TutorialState.wheelbarrow_done:
+		DialogueManager.show_dialogue_balloon(load("res://dialogue/level1.dialogue"), "interact_wheelbarrow")
+		await DialogueManager.dialogue_ended
+		TutorialState.wheelbarrow_done = true
 		return
-	DialogueManager.show_dialogue_balloon(load("res://dialogue/level1.dialogue"), "interact_wheelbarrow")
-	await DialogueManager.dialogue_ended
 	rotate_clockwise()
 	sfx_player.play()
-	tutorial_done = true
 
 
 func rotate_clockwise() -> void:

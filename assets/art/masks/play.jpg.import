@@ -1,0 +1,16 @@
+[remap]
+
+importer="bitmap"
+type="BitMap"
+uid="uid://c5pbto5506i5a"
+path="res://.godot/imported/play.jpg-7c514c7ff39ec9d2c3f7e41cae72e1b6.res"
+
+[deps]
+
+source_file="res://assets/art/masks/play.jpg"
+dest_files=["res://.godot/imported/play.jpg-7c514c7ff39ec9d2c3f7e41cae72e1b6.res"]
+
+[params]
+
+create_from=0
+threshold=0.5
