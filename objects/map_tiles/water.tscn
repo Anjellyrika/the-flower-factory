@@ -1,13 +1,10 @@
 [gd_scene format=3 uid="uid://dkcyqplmkm1tl"]
 
-[ext_resource type="Script" path="res://objects/map_tiles/water.gd" id="1_water"]
+[ext_resource type="Script" uid="uid://gqpkf4m7uudc" path="res://objects/map_tiles/water.gd" id="1_water"]
+[ext_resource type="Texture2D" uid="uid://dmx6t3rleqh7h" path="res://assets/art/sourcetile.png" id="2_n37nb"]
 
 [node name="Water" type="Node2D" unique_id=143580654]
 script = ExtResource("1_water")
 
-[node name="ColorRect" type="ColorRect" parent="."]
-offset_left = -32.0
-offset_top = -32.0
-offset_right = 32.0
-offset_bottom = 32.0
-color = Color(0.1764706, 0.7058824, 1, 1)
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1953345065]
+texture = ExtResource("2_n37nb")
