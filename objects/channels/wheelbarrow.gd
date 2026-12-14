@@ -7,11 +7,14 @@ const DIRECTION_FRAMES: SpriteFrames = preload("res://objects/channels/wheelbarr
 
 @export var play_tutorial: bool = false
 
+var _pour_tween: Tween
+
 @onready var sprite: AnimatedSprite2D = $AnimatedSprite2D
 @onready var sfx_player: AudioStreamPlayer2D = $SFX
 
 func _ready() -> void:
 	sprite.sprite_frames = DIRECTION_FRAMES
+	flow_ready.connect(_start_pouring)
 	_update_sprite()
 
 
@@ -31,7 +34,29 @@ func rotate_clockwise() -> void:
 	changed.emit()
 
 
+func _update_water_visual() -> void:
+	_update_sprite()
+
+
+func _start_pouring() -> void:
+	_update_sprite()
+	if not can_flow:
+		return
+	_pour_tween = create_tween()
+	_pour_tween.tween_property(sprite, "position", Vector2(output_direction) * 5.0, 0.12)
+	_pour_tween.tween_property(sprite, "position", Vector2.ZERO, 0.18)
+
+
 func _update_sprite() -> void:
+	if _pour_tween:
+		# Stop pouring animation when another animation is queued
+		_pour_tween.kill()
+		_pour_tween = null
+	sprite.position = Vector2.ZERO
+	if can_flow:
+		sprite.animation = &"pouring"
+	else:
+		sprite.animation = &"watered" if watered else &"directions"
 	sprite.rotation = -rotation
 	match get_output_direction():
 		Vector2i.LEFT:

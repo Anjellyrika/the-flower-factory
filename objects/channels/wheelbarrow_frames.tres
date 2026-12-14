@@ -1,6 +1,8 @@
 [gd_resource type="SpriteFrames" format=3 uid="uid://bx5kk13aovt61"]
 
 [ext_resource type="Texture2D" uid="uid://c1yy3e8g880ls" path="res://assets/art/wheelbarrow-sprites.png" id="1_sheet"]
+[ext_resource type="Texture2D" uid="uid://huhjut63ltdc" path="res://assets/art/wheelbarrow-sprites-pouring.png" id="2_a4ypr"]
+[ext_resource type="Texture2D" uid="uid://bx0pfwt36303e" path="res://assets/art/wheelbarrow-sprites-watered.png" id="3_vr7f6"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_0"]
 atlas = ExtResource("1_sheet")
@@ -16,6 +18,38 @@ region = Rect2(0, 64, 64, 64)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_3"]
 atlas = ExtResource("1_sheet")
+region = Rect2(64, 64, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6ldqr"]
+atlas = ExtResource("2_a4ypr")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ad7gg"]
+atlas = ExtResource("2_a4ypr")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wtg8q"]
+atlas = ExtResource("2_a4ypr")
+region = Rect2(0, 64, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fb24d"]
+atlas = ExtResource("2_a4ypr")
+region = Rect2(64, 64, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oruui"]
+atlas = ExtResource("3_vr7f6")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ou3ul"]
+atlas = ExtResource("3_vr7f6")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_eapbt"]
+atlas = ExtResource("3_vr7f6")
+region = Rect2(0, 64, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fqh4p"]
+atlas = ExtResource("3_vr7f6")
 region = Rect2(64, 64, 64, 64)
 
 [resource]
@@ -35,5 +69,39 @@ animations = [{
 }],
 "loop": 0,
 "name": &"directions",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6ldqr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ad7gg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wtg8q")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fb24d")
+}],
+"loop": 0,
+"name": &"pouring",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_oruui")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ou3ul")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_eapbt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fqh4p")
+}],
+"loop": 0,
+"name": &"watered",
 "speed": 5.0
 }]
