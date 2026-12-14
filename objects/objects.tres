@@ -11,6 +11,7 @@
 [ext_resource type="PackedScene" path="res://objects/channels/corner_pipe.tscn" id="9_corner_pipe"]
 [ext_resource type="PackedScene" path="res://objects/channels/t_pipe.tscn" id="10_t_pipe"]
 [ext_resource type="PackedScene" path="res://objects/channels/cross_pipe.tscn" id="11_cross_pipe"]
+[ext_resource type="PackedScene" uid="uid://cr05b8c8t7xwx" path="res://objects/obstacles/weeds.tscn" id="11_w7wag"]
 
 [sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_hyp3v"]
 resource_name = "channels"
@@ -30,6 +31,7 @@ scenes/1/scene = ExtResource("6_ay0k8")
 [sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_2suqf"]
 resource_name = "obstacles"
 scenes/1/scene = ExtResource("7_2vsu8")
+scenes/2/scene = ExtResource("11_w7wag")
 
 [sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_unehg"]
 resource_name = "flower"

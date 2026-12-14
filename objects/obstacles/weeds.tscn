@@ -1,3 +1,14 @@
 [gd_scene format=3 uid="uid://cr05b8c8t7xwx"]
 
+[ext_resource type="Script" uid="uid://uapmqqwlc021" path="res://objects/obstacles/weeds.gd" id="1_6qhtv"]
+[ext_resource type="Texture2D" uid="uid://c4mky2o8nv4qf" path="res://assets/art/weeds.png" id="1_n01h5"]
+
+[ext_resource type="PackedScene" uid="uid://6d207b11a6c7" path="res://objects/interaction_area.tscn" id="3_area"]
+
 [node name="Weeds" type="Node2D" unique_id=44708775]
+script = ExtResource("1_6qhtv")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=49384537]
+texture = ExtResource("1_n01h5")
+
+[node name="InteractionArea" parent="." instance=ExtResource("3_area")]
