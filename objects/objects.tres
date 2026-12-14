@@ -1,7 +1,7 @@
 [gd_resource type="TileSet" format=3 uid="uid://cha3wu5aejg2k"]
 
 [ext_resource type="PackedScene" uid="uid://dmjpked58upu3" path="res://objects/channels/branch.tscn" id="1_k4ace"]
-[ext_resource type="PackedScene" uid="uid://bo4k4bs3rtuvb" path="res://objects/channels/halfpipe.tscn" id="2_2vsu8"]
+[ext_resource type="PackedScene" uid="uid://bo4k4bs3rtuvb" path="res://objects/channels/pipe.tscn" id="2_ay0k8"]
 [ext_resource type="PackedScene" uid="uid://dhyeiwu0a8qd3" path="res://objects/channels/hose.tscn" id="3_2suqf"]
 [ext_resource type="PackedScene" uid="uid://bl2o0sdxthjaw" path="res://objects/channels/sprinkler.tscn" id="4_unehg"]
 [ext_resource type="PackedScene" uid="uid://8g37kstt60ek" path="res://objects/channels/wheelbarrow.tscn" id="5_aakhw"]
@@ -15,7 +15,7 @@
 [sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_hyp3v"]
 resource_name = "channels"
 scenes/1/scene = ExtResource("1_k4ace")
-scenes/2/scene = ExtResource("2_2vsu8")
+scenes/2/scene = ExtResource("2_ay0k8")
 scenes/3/scene = ExtResource("3_2suqf")
 scenes/4/scene = ExtResource("4_unehg")
 scenes/5/scene = ExtResource("5_aakhw")

@@ -1,8 +1,8 @@
 [gd_scene format=3]
 
-[ext_resource type="Script" uid="uid://dmulaixqpnthy" path="res://objects/channels/halfpipe.gd" id="1_pipe"]
-[ext_resource type="Texture2D" path="res://assets/art/cornerpipe-empty.png" id="2_empty"]
-[ext_resource type="Texture2D" path="res://assets/art/cornerpipe-full.png" id="3_full"]
+[ext_resource type="Script" uid="uid://dmulaixqpnthy" path="res://objects/channels/pipe.gd" id="1_pipe"]
+[ext_resource type="Texture2D" uid="uid://2efpi87pqhmo" path="res://assets/art/cornerpipe-empty.png" id="2_empty"]
+[ext_resource type="Texture2D" uid="uid://xqh6jvv0lhbc" path="res://assets/art/cornerpipe-full.png" id="3_full"]
 
 [node name="CornerPipe" type="Node2D"]
 script = ExtResource("1_pipe")
