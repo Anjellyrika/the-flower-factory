@@ -34,7 +34,10 @@ func rotate_clockwise() -> void:
 	changed.emit()
 
 
-func _update_water_visual() -> void:
+func set_watered(value: bool) -> void:
+	if watered == value:
+		return
+	super(value)
 	_update_sprite()
 
 
