@@ -28,12 +28,18 @@ func _process(delta: float) -> void:
 		flow_ready.emit()
 
 
+func transform_direction(direction: Vector2i) -> Vector2i:
+	# Check for rotation and flip
+	var transformed := transform.basis_xform(Vector2(direction))
+	return Vector2i(transformed.normalized().round())
+
+
 func get_input_direction() -> Vector2i:
-	return Vector2i(Vector2(input_direction).rotated(rotation).round())
+	return transform_direction(input_direction)
 
 
 func get_output_direction() -> Vector2i:
-	return Vector2i(Vector2(output_direction).rotated(rotation).round())
+	return transform_direction(output_direction)
 
 
 func get_targets() -> Array[Vector2i]:

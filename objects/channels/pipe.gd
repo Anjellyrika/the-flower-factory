@@ -10,7 +10,7 @@ extends Channel
 func get_targets() -> Array[Vector2i]:
 	var targets := super()
 	for direction in extra_outputs:
-		targets.append(cell + Vector2i(Vector2(direction).rotated(rotation).round()))
+		targets.append(cell + transform_direction(direction))
 	return targets
 
 

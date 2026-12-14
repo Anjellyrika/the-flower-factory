@@ -4,7 +4,6 @@
 [ext_resource type="PackedScene" uid="uid://dkcyqplmkm1tl" path="res://objects/map_tiles/water.tscn" id="2_epb64"]
 [ext_resource type="TileSet" uid="uid://cha3wu5aejg2k" path="res://objects/objects.tres" id="3_epb64"]
 [ext_resource type="PackedScene" uid="uid://8g37kstt60ek" path="res://objects/channels/wheelbarrow.tscn" id="4_5b03i"]
-[ext_resource type="PackedScene" uid="uid://bl2o0sdxthjaw" path="res://objects/channels/sprinkler.tscn" id="4_e6u7d"]
 [ext_resource type="Script" uid="uid://elb433e5t2vs" path="res://levels/water_system.gd" id="4_water_system"]
 [ext_resource type="PackedScene" uid="uid://dhyeiwu0a8qd3" path="res://objects/channels/hose.tscn" id="5_mxc8w"]
 [ext_resource type="PackedScene" uid="uid://lidx773oq75g" path="res://entity/player.tscn" id="7_j48du"]
@@ -33,11 +32,13 @@ tile_map_data = PackedByteArray("AAAAAAAAAQAAAAAAAQABAAAAAQAAAAAAAQABAAEAAQAAAAA
 tile_set = SubResource("TileSet_dmglj")
 
 [node name="Objects" type="TileMapLayer" parent="." unique_id=870835876]
-tile_map_data = PackedByteArray("AAAAAAEAAQAAAAAAAQABAAEAAAAAAAAAAgADAAMAAgAAAAAAAQAHAAQAAAAAAAAAAgAIAAQAAAAAAAAABAAIAAMAAwAAAAAAAQA=")
+tile_map_data = PackedByteArray("AAAAAAEAAQAAAAAAAQABAAEAAAAAAAAAAgADAAMAAgAAAAAAAQAHAAQAAAAAAAAAAgAIAAQAAAAAAAAABAAIAAMAAwAAAAAAAQADAAEAAAAAAAAABiA=")
 tile_set = ExtResource("3_epb64")
 
-[node name="Sprinkler1" parent="Objects" unique_id=18581707 instance=ExtResource("4_e6u7d")]
-position = Vector2(224, 96)
+[node name="Wheelbarrow1" parent="Objects" unique_id=924564302 instance=ExtResource("4_5b03i")]
+position = Vector2(160, 96)
+rotation = 1.5707964
+play_tutorial = true
 
 [node name="Hose1" parent="Objects" unique_id=939167185 instance=ExtResource("5_mxc8w")]
 position = Vector2(224, 160)
@@ -48,11 +49,6 @@ play_tutorial = true
 [node name="Hose2" parent="Objects" unique_id=333892211 instance=ExtResource("5_mxc8w")]
 position = Vector2(224, 288)
 distance = 4
-play_tutorial = true
-
-[node name="Wheelbarrow1" parent="Objects" unique_id=924564302 instance=ExtResource("4_5b03i")]
-position = Vector2(160, 96)
-rotation = 1.5707964
 play_tutorial = true
 
 [node name="MapBoundary" type="StaticBody2D" parent="." unique_id=296073403]
