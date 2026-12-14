@@ -1,11 +1,45 @@
 [gd_scene format=3 uid="uid://ctsdsjtmb370a"]
 
-[ext_resource type="Script" path="res://menus/intro.gd" id="1_intro"]
+[ext_resource type="Script" uid="uid://ulcoteqixg3c" path="res://menus/intro.gd" id="1_intro"]
 
-[node name="Intro" type="Node2D" unique_id=1208619235]
+[node name="Intro" type="Control" unique_id=1208619235]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
 script = ExtResource("1_intro")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1863950514]
-offset_right = 1067.0
-offset_bottom = 678.0
-color = Color(0.2, 0.23529412, 0.45882353, 1)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.16470589, 0.13333334, 0.14509805, 1)
+
+[node name="FrameA" type="TextureRect" parent="." unique_id=1313835060]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="FrameB" type="TextureRect" parent="." unique_id=689652039]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
