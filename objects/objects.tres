@@ -8,6 +8,9 @@
 [ext_resource type="PackedScene" uid="uid://dkcyqplmkm1tl" path="res://objects/map_tiles/water.tscn" id="6_ay0k8"]
 [ext_resource type="PackedScene" uid="uid://bb54ljhivqun4" path="res://objects/obstacles/rock.tscn" id="7_2vsu8"]
 [ext_resource type="PackedScene" uid="uid://bujs6sy76cj3a" path="res://objects/map_tiles/flower.tscn" id="8_2suqf"]
+[ext_resource type="PackedScene" path="res://objects/channels/corner_pipe.tscn" id="9_corner_pipe"]
+[ext_resource type="PackedScene" path="res://objects/channels/t_pipe.tscn" id="10_t_pipe"]
+[ext_resource type="PackedScene" path="res://objects/channels/cross_pipe.tscn" id="11_cross_pipe"]
 
 [sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_hyp3v"]
 resource_name = "channels"
@@ -16,6 +19,9 @@ scenes/2/scene = ExtResource("2_2vsu8")
 scenes/3/scene = ExtResource("3_2suqf")
 scenes/4/scene = ExtResource("4_unehg")
 scenes/5/scene = ExtResource("5_aakhw")
+scenes/6/scene = ExtResource("9_corner_pipe")
+scenes/7/scene = ExtResource("10_t_pipe")
+scenes/8/scene = ExtResource("11_cross_pipe")
 
 [sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_by8bd"]
 resource_name = "water source"
