@@ -4,7 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://dd0t2jc8w3r35" path="res://assets/art/cat-down.png" id="2_ihc2s"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_y00b8"]
-size = Vector2(64, 64)
+size = Vector2(40, 28)
 
 [node name="Cat" type="StaticBody2D" unique_id=13180464]
 script = ExtResource("1_ihc2s")

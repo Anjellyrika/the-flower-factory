@@ -27,11 +27,16 @@ func reveal_bonus() -> void:
 	await DialogueManager.dialogue_ended
 	await _cat.play_bonus(_objects)
 
-	# Swap Rock and bonus Hose
-	_objects.remove_child(_rock_bonus)
-	_rock_bonus.queue_free()
+	# Slide the rock away
 	_hose_bonus.reparent(_objects)
+	_objects.move_child(_hose_bonus, _rock_bonus.get_index())
 	_hose_bonus.show()
+	var rock_cell := _objects.local_to_map(_rock_bonus.position)
+	var destination := _objects.map_to_local(rock_cell + Vector2i.DOWN)
+	var tween := create_tween()
+	tween.tween_property(_rock_bonus, "position", destination, 0.5)
+	await tween.finished
+
 	_water_system.register_receiver(_hose_bonus)
 	_water_system.update_water_flow()
 	_player.set_physics_process(true)
