@@ -38,5 +38,9 @@ func reveal_bonus() -> void:
 	_player.set_process_unhandled_input(true)
 
 
+func _on_birdbath_filled() -> void:
+	AnimalFriends.unlock_animal('DUCK')
+
+
 func _on_continue_pressed() -> void:
 	get_tree().change_scene_to_file("res://menus/end-menu/end-menu.tscn")

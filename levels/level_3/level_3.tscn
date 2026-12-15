@@ -12,6 +12,7 @@
 [ext_resource type="PackedScene" uid="uid://bl2o0sdxthjaw" path="res://objects/channels/sprinkler.tscn" id="7_md8fn"]
 [ext_resource type="PackedScene" uid="uid://8g37kstt60ek" path="res://objects/channels/wheelbarrow.tscn" id="8_mc5n5"]
 [ext_resource type="PackedScene" uid="uid://b5so716xesyfw" path="res://entity/cat.tscn" id="9_cat"]
+[ext_resource type="PackedScene" uid="uid://cj2lqrtoxpciw" path="res://objects/bonus/birdbath.tscn" id="10_md8fn"]
 
 [sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_dq2kg"]
 resource_name = "temp tiles"
@@ -88,6 +89,9 @@ rotation = 1.5707964
 [node name="Sprinkler4" parent="Objects" unique_id=1598289330 instance=ExtResource("7_md8fn")]
 position = Vector2(480, 480)
 
+[node name="Birdbath" parent="Objects" unique_id=1802976102 instance=ExtResource("10_md8fn")]
+position = Vector2(224, 224)
+
 [node name="BonusNodes" type="Node2D" parent="." unique_id=800399252]
 process_mode = 4
 visible = false
@@ -120,7 +124,7 @@ position = Vector2(992, 352)
 shape = SubResource("RectangleShape2D_md8fn")
 
 [node name="Player" parent="." unique_id=574021666 instance=ExtResource("4_xgkfy")]
-position = Vector2(96, 224)
+position = Vector2(800, 352)
 
 [node name="WaterSystem" type="Node" parent="." unique_id=2066586635 node_paths=PackedStringArray("objects_layer", "ground_layer")]
 script = ExtResource("5_8t4gc")
@@ -138,4 +142,5 @@ disabled = true
 text = "You watered the flowers!
 Click to Continue."
 
+[connection signal="filled" from="Objects/Birdbath" to="." method="_on_birdbath_filled"]
 [connection signal="pressed" from="WaterSystem/Continue" to="." method="_on_continue_pressed"]
