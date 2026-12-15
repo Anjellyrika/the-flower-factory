@@ -1,5 +1,5 @@
 class_name Channel
-extends Node2D
+extends WaterReceiver
 
 signal changed
 signal flow_ready
@@ -8,8 +8,7 @@ signal flow_ready
 @export var output_direction := Vector2i.RIGHT
 @export_range(0.0, 5.0, 0.1) var flow_delay := 0.2
 
-var cell: Vector2i
-var watered := false
+
 var can_flow := false
 var _time_left := 0.0
 
@@ -46,7 +45,7 @@ func get_targets() -> Array[Vector2i]:
 	return [cell + get_output_direction()] # Default target is adjacent tile
 
 
-func can_supply(target: Channel) -> bool:
+func can_supply(target: WaterReceiver) -> bool:
 	var distance_to_target := target.cell - cell
 	var water_direction := distance_to_target.sign()
 	return target.accepts_water(water_direction)
@@ -59,6 +58,7 @@ func accepts_water(water_direction: Vector2i) -> bool:
 func set_watered(value: bool) -> void:
 	if watered == value:
 		return
-	watered = value
+	
+	super.set_watered(value)
 	can_flow = false # Newly watered cells must wait for the flow delay before outputting watr
 	_time_left = flow_delay

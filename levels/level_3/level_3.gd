@@ -32,7 +32,7 @@ func reveal_bonus() -> void:
 	_rock_bonus.queue_free()
 	_hose_bonus.reparent(_objects)
 	_hose_bonus.show()
-	_water_system.register_channel(_hose_bonus)
+	_water_system.register_receiver(_hose_bonus)
 	_water_system.update_water_flow()
 	_player.set_physics_process(true)
 	_player.set_process_unhandled_input(true)

@@ -37,7 +37,7 @@ func get_targets() -> Array[Vector2i]:
 	return [cell + get_output_direction() * distance]
 
 
-func can_supply(_target: Channel) -> bool:
+func can_supply(_target: WaterReceiver) -> bool:
 	return true
 
 

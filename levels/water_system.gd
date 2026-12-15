@@ -6,7 +6,7 @@ const SPLASH_SCENE := preload("res://objects/map_tiles/splash.tscn")
 @export var objects_layer: TileMapLayer
 @export var ground_layer: TileMapLayer
 
-var channels: Dictionary[Vector2i, Channel] = {}
+var receivers: Dictionary[Vector2i, WaterReceiver] = {}
 var _water_sources: Array[Channel] = []
 var _splashes: Dictionary[Vector2i, Node2D] = {}
 var _splash_parent: Node2D
@@ -23,8 +23,8 @@ func _ready() -> void:
 		if object is Flower: # Record flower locations
 			_flowers.append(object)
 			object.bloomed.connect(_on_flower_bloomed)
-		if object is Channel: # Record channel locations
-			register_channel(object)
+		if object is WaterReceiver: # Record channel locations
+			register_receiver(object)
 	_splash_parent = Node2D.new()
 	_splash_parent.name = "Splashes"
 	objects_layer.add_child(_splash_parent)
@@ -32,14 +32,20 @@ func _ready() -> void:
 	_on_flower_bloomed()
 
 
-func register_channel(channel: Channel) -> void:
-	channel.cell = objects_layer.local_to_map(objects_layer.to_local(channel.global_position))
-	channels[channel.cell] = channel
-	channel.changed.connect(update_water_flow)
-	channel.flow_ready.connect(update_water_flow)
-	if channel is WaterSource:
-		_water_sources.append(channel)
-		channel.set_watered(true)
+func register_receiver(receiver: WaterReceiver) -> void:
+	receiver.cell = objects_layer.local_to_map(objects_layer.to_local(receiver.global_position))
+	receivers[receiver.cell] = receiver
+	if receiver is Channel:
+		var channel = receiver
+		channel.changed.connect(update_water_flow)
+		channel.flow_ready.connect(update_water_flow)
+	if receiver is WaterSource:
+		_water_sources.append(receiver)
+		receiver.set_watered(true)
+
+
+func get_receiver_at(cell: Vector2i) -> WaterReceiver:
+	return receivers.get(cell)
 
 
 func _on_flower_bloomed() -> void:
@@ -53,30 +59,37 @@ func _on_flower_bloomed() -> void:
 
 
 func update_water_flow() -> void:
-	var watered_channels: Array[Channel] = _water_sources.duplicate()
+	var watered_receivers: Array[WaterReceiver] = []
+	watered_receivers.assign(_water_sources)
 	var wet_cells: Dictionary[Vector2i, bool] = {}
-	var channels_checked = 0
-	while channels_checked < watered_channels.size():
-		var current_channel = watered_channels[channels_checked]
-		channels_checked += 1
+	var receivers_checked = 0
+	while receivers_checked < watered_receivers.size():
+		var current_receiver = watered_receivers[receivers_checked]
+		receivers_checked += 1
+		
+		if not current_receiver is Channel:
+			continue
+		
+		var current_channel = current_receiver
 		if not current_channel.can_flow:
 			continue
+		
 		for target_cell in current_channel.get_targets():
-			# Find valid channel object in cell
-			var target_channel = channels.get(target_cell)
-			if target_channel == null:
+			# Find valid receiver object in cell
+			var target_receiver = get_receiver_at(target_cell)
+			if target_receiver == null:
 				if _is_empty_ground(target_cell):
 					wet_cells[target_cell] = true
 				continue
-			if target_channel in watered_channels:
+			if target_receiver in watered_receivers:
 				continue
 			# Check input direction
-			if current_channel.can_supply(target_channel):
-				watered_channels.append(target_channel)
+			if current_channel.can_supply(target_receiver):
+				watered_receivers.append(target_receiver)
 
-	# Update watered state in all channels
-	for channel in channels.values():
-		channel.set_watered(channel in watered_channels)
+	# Update watered state in all receivers
+	for receiver in receivers.values():
+		receiver.set_watered(receiver in watered_receivers)
 	_update_splashes(wet_cells)
 
 
