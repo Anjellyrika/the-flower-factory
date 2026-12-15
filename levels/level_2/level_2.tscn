@@ -92,5 +92,5 @@ Click to Continue."
 position = Vector2(319, 406)
 zoom = Vector2(1.5, 1.5)
 
-[connection signal="bonus_unlocked" from="Objects/Cardboard" to="." method="_on_cardboard_bonus_unlocked"]
+[connection signal="fixed" from="Objects/Cardboard" to="." method="_on_cardboard_fixed"]
 [connection signal="pressed" from="WaterSystem/Continue" to="." method="_on_continue_pressed"]
