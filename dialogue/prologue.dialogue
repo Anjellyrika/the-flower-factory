@@ -2,69 +2,68 @@
 do hide_frame(0.0)
 ???: For the longest time, I never really had a home. 
 
-do show_frame("1a", 0.0)
-do show_frame("1b", 9.0)
+do show_frame("1a", 2.0)
 ???: When I was a puppy, I was abandoned by my old owners.
 
+do show_frame("1b", 2.0)
 ???: I never really understood why. I still don’t.
 
 ???: But in the end, it was out of my control.
 
-???: …
-
 do show_frame("2")
-???: I was abandoned. A stray, lost and forced to wander the streets.
+???: I was a stray, lost and forced to wander the streets.
 
 ???: A few things rang loudly in my head.
 
-???: Thirst. Hunger. Desperation…
+???: Thirst. Hunger. Desperation...
 
-do show_frame("3", 0.0)
-???: … Fear.  
+do show_frame("3")
+do wait(1.5)
+???: Fear.  
 
 do show_frame("4", 0.0)
-???: …
+???: !
 
 do hide_frame(0.0)
-do show_frame("5", 1.5)
 ???: I didn’t want to give up. But the world around me wished I did.
+
+do show_frame("5", 1.5)
 
 ???: My legs were tired. My will to keep walking was waning.
 
 ???: Until even my very heart couldn’t take it anymore.
 
-???: …
+do show_frame("6a", 0.5)
+???: ...
 
-do show_frame("6a", 0.0)
-do show_frame("6b-scent", 2.5)
+do show_frame("6b-scent")
 ???: Just as I was about to lie down and accept my fate, I smelled a fragrant scent.
 
 ???: It felt invigorating. I knew I’d die with a smile if I were to die at that very moment. 
 
-???: I had already accepted my fate. But suddenly… I wished I could live for just a little bit longer.
+???: I had already accepted my fate. But suddenly... I wished I could live for just a little bit longer.
 
 do show_frame("7")
 ???: I wanted to find where this scent came from. It’s the least I could do to say thank you.
 
-???: And so… I searched for that scent. 
+???: And so... I searched for that scent. 
 
 ???: However, my body was weak. With every second it only got weaker.
 
 ???: I didn’t know how much time I had left, but I kept searching nonetheless.
-
-???: …
 
 do show_frame("8a-fence")
 ???: My search led me to a hole in a garden fence.
 
 ???: I didn’t care if it was dangerous, I wanted to see the source of that lovely scent. 
 
-???: Without a second thought, I entered. And past the garden fence was…
+???: Without a second thought, I entered. And past the garden fence was...
 
 do show_frame("8b", 1.5)
+do wait(4.0)
 ???: A paradise. A lovely garden filled with flowers and animals.
 
-???: There were birds, cats, squirrels… And so many more.
+???: There were birds, cats, butterflies... And so many more.
 
 ???: Cautiously I walked in. But thankfully, nobody seemed to mind my entry.
 
@@ -72,22 +71,16 @@ do show_frame("8b", 1.5)
 
 ???: Everyone was peaceful, living in harmony.
 
-???: … I wondered if I was still even alive. Maybe I died a long time ago, before I even smelled that scent.
-
-do show_frame("9")
-???: …
-
+???: ... I wondered if I was still even alive. Maybe I died a long time ago, before I even smelled that scent.
 
 ???: But I can’t stop here. I’m this close to finally seeing it.
 
 ???: And so I went further into the garden. My nose helped me for one last time to follow that scent, getting closer to the source.
 
-???: …
-
 do show_frame("10")
 ???: And finally, I found it. 
 
-???: Within this whole garden… A single, pink flower.
+???: Within this whole garden... A single, pink flower.
 
 ???: Trying to say thank you, I barked a few times at it. 
 
@@ -96,25 +89,22 @@ do show_frame("10")
 ???: I smelled its scent for one last time, the fragrance gracing me in a warm embrace.
 
 do show_frame("11")
-???: And so… I laid down next to the flower.
+???: And so... I laid down next to the flower.
 
 ???: It was finally time for me to go, after all. 
 
-???: I was afraid, but…
+???: I was afraid, but...
 
-???: Perhaps, if I were to die here right beside this flower… It’ll be alright.
+???: Perhaps, if I were to die here right beside this flower... It’ll be alright.
 
 ???: I smile with that thought. 
 
-???: …
-
 ???: What was left of my little strength finally fades away, and my eyes slowly close.
 
-
 do hide_frame(1.5)
-???: …
+???: ...
 
-???: But… For some reason, my fate didn’t end there.
+???: But... For some reason, my fate didn’t end there.
 
 do show_frame("12", 1.5)
 ???: My eyes opened. I was in shock – how was I still alive?
@@ -122,13 +112,11 @@ do show_frame("12", 1.5)
 ???: I scanned my surroundings. It looked like I was in someone’s living room. 
 
 do show_frame("13")
-???: And… In front of me were two bowls. One with food, one with water.
+???: And... In front of me were two bowls. One with food, one with water.
 
 ???: Instinctively, I ate the food and water in a blink of an eye. 
 
-???: I wasn’t hungry, thirsty, cold, nor desperate anymore… I couldn’t help but cry softly.
-
-???: …
+???: I wasn’t hungry, thirsty, cold, nor desperate anymore... I couldn’t help but cry softly.
 
 do show_frame("14")
 Elderly Man: “Ah, you’re awake. Boy, I was worried I was too late.”
@@ -139,14 +127,13 @@ Elderly Man: “Easy now. I’m not here to hurt you.”
 
 ???: Of course, he meant no harm. He’s who took me into his home, after all.
 
-???: I was cautious but… Soon enough, I slowly approached the man who saved me.
+???: I was cautious but... Soon enough, I slowly approached the man who saved me.
 
-???: …
-
-do show_frame("15")
 ???: I stood there in front of him, unsure what to do. He patted me on the head soon after.
 
-Elderly Man: Ah… What's your name?
+do show_frame("15")
+do wait(1.0)
+Elderly Man: Ah... What's your name?
 
 ???: ?
 
@@ -158,10 +145,8 @@ Elderly Man: But look at you, so bright and full of vigor. What spirit!
 
 Elderly Man: For that, I think I'll call you Diwa. 
 
-do get_tree().current_scene.tween_background_color(Color(0.4, 0.65, 0.9, 1.0))
-
 do show_frame("16")
-Diwa: …
+do wait(1.0)
 
 Diwa: Bark!
 
@@ -173,16 +158,14 @@ Diwa: The human inspected my dirty broken body.
 
 Elderly Man: I’m guessing you were abandoned?
 
-Diwa: I didn’t know how to respond back then, so I turned my head away and whispered softly instead.
+Diwa: I didn’t know how to respond back then, so I turned my head away and whimpered softly instead.
 
 do show_frame("17")
-Elderly Man: Oh… Well, if you’d like, you could stay here with me and the others.
+Elderly Man: Oh... Well, if you’d like, you could stay here with me and the others.
 
 Diwa: A new home? I looked at the man’s face, he seemed nice enough. 
 
-Diwa: But would abandon me too?
-
-Diwa: …
+Diwa: But won't he abandon me too?
 
 Diwa: Yet, his kind smile and honest eyes, blocked only by thick transparent lenses, convinced me I can trust him.
 
@@ -190,16 +173,17 @@ Diwa: And so, I barked happily at the idea of being taken in.
 
 Elderly Man: Alright then. Welcome to our family, “Diwa”. 
 
-do show_frame("18")
 Diwa: I jumped to his embrace as I heard those words. He hugged me warmly in response.
 
 Elderly Man: Haha! Come here!
 
-Diwa: At last… I found my new home.
+Diwa: At last... I found my new home.
 
-Diwa: …
+do hide_frame(2.0)
+Diwa: ...
 
 do show_frame("19")
+do wait(1.0)
 Diwa: As the years passed by, I became a loyal dog to Gramps.
 
 Diwa: I would watch him water and take care of his lovely garden. Even after all these years I still can’t believe how wondrous of a place it is.
@@ -209,37 +193,33 @@ Diwa: Sometimes, I played with the other animals in the garden. We’d run aroun
 
 Diwa: Sometimes Gramps would join us too, though he can’t play so much because of his old age.
 
-do show_frame("21")
 Diwa: Without realizing it, I had grown up.
 
-Diwa: …
-
+do wait(1.0)
+do show_frame("21")
 Diwa: Sometimes, Gramps would leave the house and garden for a few days. Rarely, those days would turn to a whole week without him.
 
 Diwa: Whenever he was gone, I would stay inside the house and take care of myself. 
 
 Diwa: I’m glad he taught me how to take care of myself.
 
-Diwa: …
-
 Diwa: Gramps would always come back though, thankfully. Usually with a toy or a nice treat. 
 
-Diwa: … Sometimes even cute dog clothes that I would rarely wear. 
+Diwa: ... Sometimes even cute dog clothes that I would rarely wear. 
 
-Diwa: But for once… One of his trips would take longer than usual.
+Diwa: But for once... One of his trips would take longer than usual.
 
 Diwa: At first, I thought it was a week-long trip out. But then came another week without Gramps.
 
-Diwa: …
-
-do get_tree().current_scene.tween_background_color(Color(0.2, 0.23529412, 0.45882353, 1.0))
+Diwa: ...
 
 do show_frame("22")
+do wait(2.5)
 Diwa: And then, a third week without Gramps.
 
-Diwa: … Where did Gramps go?
+Diwa: ... Where did Gramps go?
 
-Diwa: I was told to never leave the house except if I had to tend to the garden but… I had to know. 
+Diwa: I was told to never leave the house except if I had to tend to the garden but... I had to know. 
 
 do show_frame("23")
 Diwa: And so I left, looking for Gramps.
@@ -248,7 +228,7 @@ Diwa: Thankfully, I was smarter this time, so I could survive living on the stre
 
 Diwa: Though it was as cold and scary as I had remembered it to be, I didn’t stop in my search.
 
-Diwa: …
+Diwa: ...
 
 Diwa: My search took days. Those days turned to weeks, and weeks turned to months.
 
@@ -264,14 +244,14 @@ Diwa: As I prepared to head back home, some part of me was wishing that maybe...
 do show_frame("22b", 1.5)
 Diwa: Just maybe, he might be there waiting for me.
 
-Diwa: And if not… The garden and friends I have back home can cheer me up. 
+Diwa: And if not... The garden and friends I have back home can cheer me up. 
 
 Diwa: I told them I'd be back. I miss them dearly.
 
 Diwa: I remembered the way back home, thankfully, and arrived after traveling for a few days.
 
 do hide_frame(1.5)
-Diwa: …
+Diwa: ...
 
 Diwa: I was gone for too long.
 
@@ -282,47 +262,40 @@ Diwa: My friends and the other animals were gone. They must’ve left now that t
 
 Diwa: Will they come back?
 
-do show_frame("25")
 Diwa: I'm here! Friends! Please don't leave me alone...
 
 Diwa: ...
 
 Diwa: I was stupid. 
 
-do show_frame("24")
-Diwa: I was so focused on trying to find Gramps that… I forgot about my duty: To take care of the garden – of the pride and paradise he created for strays like me.
-
-Diwa: …
+Diwa: I was so focused on trying to find Gramps that... I forgot about my duty: To take care of the garden – of the pride and paradise he created for strays like me.
 
 Diwa: But, I had to move on. I went back inside the house, passing by the dying garden.
 
-Diwa: Yet… Gramps still wasn’t there. Where was he?
+Diwa: Yet... Gramps still wasn’t there. Where was he?
 
-do show_frame("26")
+do show_frame("26a")
 Diwa: I was terrified again. My new home didn't feel like home anymore. It was gone.
 
-Diwa: And its owner, Gramps… Gone as well. 
+Diwa: And its owner, Gramps... Gone as well. 
 
-Diwa: The reality of it all was setting in when…
+Diwa: The reality of it all was setting in when...
 
-do show_frame("26b-scent", 1.5)
+do show_frame("26b", 1.5)
 Diwa: A familiar scent graced my nose once more.
 
 Diwa: I knew where that scent came from this time, even if it was so faint that even my nose could barely pick it up.
 
-do show_frame("27")
 Diwa: I rushed over to my beloved pink flower.
 
-Diwa: …
-
 do show_frame("28")
-Diwa: There it was. It was on the brink of dying, but… Still, it hung on.
+Diwa: There it was. It was on the brink of dying, but... Still, it hung on.
 
 Diwa: Were you waiting... for me?
 
 Diwa: The flower didn't speak as usual.
 
-Diwa: I’ve gotta do something… What did Gramps always do in times like this?
+Diwa: I’ve gotta do something... What did Gramps always do in times like this?
 
 Diwa: Ah! I know what the flower needs. 
 
