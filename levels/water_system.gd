@@ -1,6 +1,8 @@
 class_name WaterSystem
 extends Node
 
+signal level_completed
+
 const SPLASH_SCENE := preload("res://objects/map_tiles/splash.tscn")
 
 @export var objects_layer: TileMapLayer
@@ -12,12 +14,7 @@ var _splashes: Dictionary[Vector2i, Node2D] = {}
 var _splash_parent: Node2D
 var _flowers: Array[Flower] = []
 
-@onready var _continue_button: Button = $Continue
-
-
 func _ready() -> void:
-	_continue_button.hide()
-	_continue_button.disabled = true
 	objects_layer.update_internals()
 	for object in objects_layer.get_children():
 		if object is Flower: # Record flower locations
@@ -54,8 +51,7 @@ func _on_flower_bloomed() -> void:
 	for flower in _flowers:
 		if not flower.is_bloomed:
 			return
-	_continue_button.disabled = false
-	_continue_button.show()
+	level_completed.emit()
 
 
 func update_water_flow() -> void:

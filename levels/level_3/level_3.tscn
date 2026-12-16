@@ -13,6 +13,7 @@
 [ext_resource type="PackedScene" uid="uid://8g37kstt60ek" path="res://objects/channels/wheelbarrow.tscn" id="8_mc5n5"]
 [ext_resource type="PackedScene" uid="uid://b5so716xesyfw" path="res://entity/cat.tscn" id="9_cat"]
 [ext_resource type="PackedScene" uid="uid://cj2lqrtoxpciw" path="res://objects/bonus/birdbath.tscn" id="10_md8fn"]
+[ext_resource type="PackedScene" uid="uid://ix4l8pjkjtit" path="res://menus/continue-button.tscn" id="14_mc5n5"]
 
 [sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_dq2kg"]
 resource_name = "temp tiles"
@@ -131,16 +132,10 @@ script = ExtResource("5_8t4gc")
 objects_layer = NodePath("../Objects")
 ground_layer = NodePath("../Grass")
 
-[node name="Continue" type="Button" parent="WaterSystem" unique_id=1084625413]
-visible = false
-offset_left = 543.0
-offset_top = 481.0
-offset_right = 922.0
-offset_bottom = 579.0
-theme_override_font_sizes/font_size = 32
-disabled = true
-text = "You watered the flowers!
-Click to Continue."
+[node name="UI" type="CanvasLayer" parent="." unique_id=1540847645]
+
+[node name="Continue" parent="UI" unique_id=194164729 node_paths=PackedStringArray("water_system") instance=ExtResource("14_mc5n5")]
+water_system = NodePath("../../WaterSystem")
 
 [connection signal="filled" from="Objects/Birdbath" to="." method="_on_birdbath_filled"]
-[connection signal="pressed" from="WaterSystem/Continue" to="." method="_on_continue_pressed"]
+[connection signal="pressed" from="UI/Continue" to="." method="_on_continue_pressed"]

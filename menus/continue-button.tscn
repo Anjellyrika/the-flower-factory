@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://ix4l8pjkjtit"]
+
+[ext_resource type="Texture2D" uid="uid://bkmrylk2mg515" path="res://assets/art/next.png" id="1_mrbnm"]
+[ext_resource type="Script" uid="uid://w3m764au1yuw" path="res://menus/continue_button.gd" id="2_n4s18"]
+
+[node name="Continue" type="TextureButton" unique_id=194164729]
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -189.0
+offset_top = -86.0
+offset_right = -24.428528
+offset_bottom = -22.0
+grow_horizontal = 0
+grow_vertical = 0
+mouse_default_cursor_shape = 2
+disabled = true
+texture_normal = ExtResource("1_mrbnm")
+ignore_texture_size = true
+stretch_mode = 4
+script = ExtResource("2_n4s18")

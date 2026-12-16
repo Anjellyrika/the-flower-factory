@@ -3,6 +3,7 @@ extends Control
 const FRAME_PATH := "res://assets/art/cutscene/intro/%s.png"
 
 var _frame_tween: Tween
+var _finish_requested = false
 
 @onready var _current: TextureRect = $FrameA
 @onready var _incoming: TextureRect = $FrameB
@@ -28,6 +29,13 @@ func show_frame(frame_name: String, duration: float = 0.6) -> void:
 
 func hide_frame(duration: float = 0.6) -> void:
 	_transition_to(null, duration)
+
+
+func finish_intro() -> void:
+	if _finish_requested:
+		return
+	_finish_requested = true
+	get_tree().change_scene_to_file("res://levels/level_1/level_1.tscn")
 
 
 func _transition_to(texture: Texture2D, duration: float) -> void:
@@ -60,3 +68,8 @@ func _finish_transition() -> void:
 	_current.modulate.a = 1.0
 	_incoming.texture = null
 	_frame_tween = null
+
+
+func _on_skip_pressed() -> void:
+	print("skip")
+	finish_intro()

@@ -6,6 +6,7 @@
 [ext_resource type="Script" uid="uid://elb433e5t2vs" path="res://levels/water_system.gd" id="4_water_system"]
 [ext_resource type="PackedScene" uid="uid://dhyeiwu0a8qd3" path="res://objects/channels/hose.tscn" id="5_mxc8w"]
 [ext_resource type="PackedScene" uid="uid://lidx773oq75g" path="res://entity/player.tscn" id="7_j48du"]
+[ext_resource type="PackedScene" uid="uid://ix4l8pjkjtit" path="res://menus/continue-button.tscn" id="8_j48du"]
 [ext_resource type="Script" uid="uid://crp7sxqm0i0cw" path="res://levels/level_1/level_1.gd" id="9_level"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_boundary_horizontal"]
@@ -72,19 +73,14 @@ script = ExtResource("4_water_system")
 objects_layer = NodePath("../Objects")
 ground_layer = NodePath("../Grass")
 
-[node name="Continue" type="Button" parent="WaterSystem" unique_id=74219248]
-visible = false
-offset_left = 20.0
-offset_top = 316.0
-offset_right = 399.0
-offset_bottom = 414.0
-theme_override_font_sizes/font_size = 32
-disabled = true
-text = "You watered the flower!
-Click to Continue."
-
 [node name="Camera2D" type="Camera2D" parent="." unique_id=981282517]
 position = Vector2(319, 214)
 zoom = Vector2(1.5, 1.5)
 
-[connection signal="pressed" from="WaterSystem/Continue" to="." method="_on_continue_pressed"]
+[node name="UI" type="CanvasLayer" parent="." unique_id=1839290544]
+
+[node name="Continue" parent="UI" unique_id=194164729 node_paths=PackedStringArray("water_system") instance=ExtResource("8_j48du")]
+water_system = NodePath("../../WaterSystem")
+
+[connection signal="level_completed" from="WaterSystem" to="." method="_on_water_system_level_completed"]
+[connection signal="pressed" from="UI/Continue" to="." method="_on_continue_pressed"]
