@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://b150v8a2i5m1g"]
+
+[ext_resource type="PackedScene" uid="uid://dfp8urdyj4ey0" path="res://objects/map_tiles/grass.tscn" id="1_w5b3r"]
+
+[node name="Grass" unique_id=842004773 instance=ExtResource("1_w5b3r")]
+
+[node name="GrassSprite" parent="." index="0" unique_id=175206971]
+modulate = Color(1, 0.80883336, 0.63, 1)
