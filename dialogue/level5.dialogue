@@ -1,0 +1,15 @@
+~ start
+
+do SfxPlayer.play_random_bark()
+
+Diwa: Arf, this part of the garden has flooded...
+
+Diwa: No matter, at least it has kept the grass around it healthy.
+
+Diwa: But that poor tree is surrounded by weeds...I have to help it too.
+
+if 'DUCK' in AnimalFriends.unlocked:
+	???: Quack!
+	Diwa: Woof?
+	#TODO: Continue dialogue with Pan
+=> END

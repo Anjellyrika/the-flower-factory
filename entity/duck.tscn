@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://b3veofpqyqhcw"]
+
+[ext_resource type="Script" uid="uid://bc7iivp71f81x" path="res://entity/bonus_animal.gd" id="1_prib0"]
+[ext_resource type="Texture2D" uid="uid://dffck4dde6ngb" path="res://assets/art/rock5spiky.png" id="1_qkkmr"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_prib0"]
+atlas = ExtResource("1_qkkmr")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_y00b8"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_prib0")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="Duck" type="Node2D" unique_id=1639247155]
+script = ExtResource("1_prib0")
+metadata/_custom_type_script = "uid://bc7iivp71f81x"
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1480090169]
+sprite_frames = SubResource("SpriteFrames_y00b8")
