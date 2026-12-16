@@ -36,9 +36,9 @@ func register_receiver(receiver: WaterReceiver) -> void:
 		var channel = receiver
 		channel.changed.connect(update_water_flow)
 		channel.flow_ready.connect(update_water_flow)
-	if receiver is WaterSource:
-		_water_sources.append(receiver)
-		receiver.set_watered(true)
+		if channel is WaterSource or channel.act_as_water_source:
+			_water_sources.append(receiver)
+			receiver.set_watered(true)
 
 
 func get_receiver_at(cell: Vector2i) -> WaterReceiver:

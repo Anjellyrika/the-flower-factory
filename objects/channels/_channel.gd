@@ -7,6 +7,7 @@ signal flow_ready
 @export var input_direction := Vector2i.LEFT
 @export var output_direction := Vector2i.RIGHT
 @export_range(0.0, 5.0, 0.1) var flow_delay := 0.2
+@export var act_as_water_source := false
 
 
 var can_flow := false
