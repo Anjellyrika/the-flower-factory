@@ -13,11 +13,13 @@ Diwa: I must continue what he started. But where should I plant these seeds?
 Where to scatter Gramps' last seed packet?
 - Near the old bench
 	do AnimalFriends.seedpacket_choice = 1
+	do SfxPlayer.play_random_bark()
 	Diwa: Near the old bench feels right. Gramps loved sitting there and watching my animal friends play.
 	Diwa: I miss them so much...
 
 - Near the rock path entrance
 	do AnimalFriends.seedpacket_choice = 2
+	do SfxPlayer.play_random_bark()
 	Diwa: If I plant them near the rock path, I wonder if the scent of the flowers would guide my animal friends back home...
 
 Diwa: ...There is more work to be done.
