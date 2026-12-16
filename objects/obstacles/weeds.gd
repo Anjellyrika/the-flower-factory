@@ -1,4 +1,7 @@
+class_name Weeds
 extends Node2D
+
+signal pulled
 
 var _pulling := false
 
@@ -14,6 +17,7 @@ func interact() -> void:
 	tween.parallel().tween_property($Sprite2D, "modulate:a", 0.0, 0.3)
 	await tween.finished
 
+	pulled.emit()
 	var layer := get_parent() as TileMapLayer
 	if layer != null:
 		layer.erase_cell(layer.local_to_map(position))

@@ -9,6 +9,7 @@ const SPLASH_SCENE := preload("res://objects/map_tiles/splash.tscn")
 @export var ground_layer: TileMapLayer
 
 var receivers: Dictionary[Vector2i, WaterReceiver] = {}
+var _weed_cells: Dictionary[Vector2i, Weeds] = {}
 var _water_sources: Array[Channel] = []
 var _splashes: Dictionary[Vector2i, Node2D] = {}
 var _splash_parent: Node2D
@@ -17,6 +18,10 @@ var _flowers: Array[Flower] = []
 func _ready() -> void:
 	objects_layer.update_internals()
 	for object in objects_layer.get_children():
+		if object is Weeds:
+			var cell := objects_layer.local_to_map(object.position)
+			_weed_cells[cell] = object
+			object.pulled.connect(_on_weeds_pulled.bind(cell))
 		if object is Flower: # Record flower locations
 			_flowers.append(object)
 			object.bloomed.connect(_on_flower_bloomed)
@@ -42,7 +47,14 @@ func register_receiver(receiver: WaterReceiver) -> void:
 
 
 func get_receiver_at(cell: Vector2i) -> WaterReceiver:
+	if _weed_cells.has(cell):
+		return null
 	return receivers.get(cell)
+
+
+func _on_weeds_pulled(cell: Vector2i) -> void:
+	_weed_cells.erase(cell)
+	update_water_flow()
 
 
 func _on_flower_bloomed() -> void:

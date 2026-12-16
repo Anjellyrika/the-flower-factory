@@ -6,3 +6,7 @@ func _ready() -> void:
 
 func _on_continue_pressed() -> void:
 	get_tree().change_scene_to_file("res://levels/level_6/level6.tscn")
+
+
+func _on_fig_tree_roots_tree_watered() -> void:
+	AnimalFriends.unlock_animal('BAT')

@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://dxq1p3uxq544y"]
+
+[ext_resource type="Script" uid="uid://n115ymb6dbga" path="res://objects/bonus/figtreeroots.gd" id="1_2u0hl"]
+[ext_resource type="Texture2D" uid="uid://dttqud2taqvap" path="res://assets/art/fig_tree.png" id="1_vmpr2"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2u0hl"]
+atlas = ExtResource("1_vmpr2")
+region = Rect2(0, 256, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_y00b8"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2u0hl")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="FigTreeRoots" type="Node2D" unique_id=614047069]
+script = ExtResource("1_2u0hl")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1755965269]
+sprite_frames = SubResource("SpriteFrames_y00b8")
