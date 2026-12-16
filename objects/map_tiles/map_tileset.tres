@@ -1,7 +1,6 @@
 [gd_resource type="TileSet" format=3 uid="uid://b5xwws3aq6wlc"]
 
 [ext_resource type="PackedScene" uid="uid://dfp8urdyj4ey0" path="res://objects/map_tiles/grass.tscn" id="1_d1pcs"]
-[ext_resource type="PackedScene" uid="uid://dkcyqplmkm1tl" path="res://objects/map_tiles/water.tscn" id="2_fgcbs"]
 [ext_resource type="PackedScene" uid="uid://bepnt3n16blf8" path="res://objects/map_tiles/fence.tscn" id="3_fmni3"]
 [ext_resource type="PackedScene" uid="uid://b150v8a2i5m1g" path="res://objects/map_tiles/grass_dry.tscn" id="4_fgcbs"]
 [ext_resource type="PackedScene" uid="uid://bxfdm8pqmjbtt" path="res://objects/map_tiles/rockpath.tscn" id="5_fmni3"]
@@ -9,7 +8,6 @@
 [sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_8jbay"]
 resource_name = "maptiles"
 scenes/1/scene = ExtResource("1_d1pcs")
-scenes/2/scene = ExtResource("2_fgcbs")
 scenes/3/scene = ExtResource("3_fmni3")
 scenes/4/scene = ExtResource("4_fgcbs")
 scenes/5/scene = ExtResource("5_fmni3")

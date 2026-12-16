@@ -6,3 +6,5 @@ func _on_continue_pressed() -> void:
 	await DialogueManager.dialogue_ended
 	
 	get_tree().change_scene_to_file("res://menus/end-menu/end-menu.tscn")
+
+#TODO: Replace grass placeholder with bench
