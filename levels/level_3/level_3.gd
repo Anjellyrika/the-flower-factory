@@ -3,7 +3,7 @@ extends Node2D
 @onready var _objects: TileMapLayer = $Objects
 @onready var _rock_bonus: StaticBody2D = $"Objects/Rock-Bonus"
 @onready var _hose_bonus: Channel = $"BonusNodes/Hose-Bonus"
-@onready var _cat: Cat = $BonusNodes/Cat
+@onready var _cat: BonusAnimal = $BonusNodes/Cat
 @onready var _water_system: WaterSystem = $WaterSystem
 @onready var _player: CharacterBody2D = $Player
 
