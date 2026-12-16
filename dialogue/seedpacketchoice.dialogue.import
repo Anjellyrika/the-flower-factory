@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=18
+type="Resource"
+uid="uid://j1m4p0xu06gx"
+path="res://.godot/imported/seedpacketchoice.dialogue-a819924e1e82812051fd136082e736c0.tres"
+
+[deps]
+
+source_file="res://dialogue/seedpacketchoice.dialogue"
+dest_files=["res://.godot/imported/seedpacketchoice.dialogue-a819924e1e82812051fd136082e736c0.tres"]
+
+[params]
+
+defaults=true

@@ -48,4 +48,4 @@ func _on_birdbath_filled() -> void:
 
 
 func _on_continue_pressed() -> void:
-	get_tree().change_scene_to_file("res://menus/end-menu/end-menu.tscn")
+	get_tree().change_scene_to_file("res://levels/level_4/level4.tscn")

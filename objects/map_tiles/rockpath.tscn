@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://bxfdm8pqmjbtt"]
+
+[ext_resource type="Texture2D" uid="uid://blqqp7sf8i3mw" path="res://assets/art/rock3path.png" id="1_q1ttn"]
+
+[node name="Rockpath" type="Node2D" unique_id=854041739]
+
+[node name="RockPathSprite" type="Sprite2D" parent="." unique_id=581629491]
+texture = ExtResource("1_q1ttn")
