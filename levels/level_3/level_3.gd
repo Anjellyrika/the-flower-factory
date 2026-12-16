@@ -24,7 +24,9 @@ func reveal_bonus() -> void:
 	_cat.reparent(self)
 	_cat.show()
 	DialogueManager.show_dialogue_balloon(load("res://dialogue/bonus.dialogue"), "start")
-	await DialogueManager.dialogue_ended
+
+
+func play_bonus() -> void:
 	await _cat.play_bonus(_objects)
 
 	# Slide the rock away
@@ -36,6 +38,8 @@ func reveal_bonus() -> void:
 	var tween := create_tween()
 	tween.tween_property(_rock_bonus, "position", destination, 0.5)
 	await tween.finished
+	
+	await _cat.leave()
 
 	_water_system.register_receiver(_hose_bonus)
 	_water_system.update_water_flow()

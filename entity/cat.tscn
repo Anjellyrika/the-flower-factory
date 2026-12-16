@@ -2,9 +2,37 @@
 
 [ext_resource type="Script" uid="uid://cvpwj8vsnhm1d" path="res://entity/cat.gd" id="1_ihc2s"]
 [ext_resource type="Texture2D" uid="uid://dd0t2jc8w3r35" path="res://assets/art/cat-down.png" id="2_ihc2s"]
+[ext_resource type="Texture2D" uid="uid://bqwevw2qegbl0" path="res://assets/art/cat.png" id="3_3i3u3"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_y00b8"]
 size = Vector2(40, 28)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_66uld"]
+atlas = ExtResource("2_ihc2s")
+region = Rect2(0, 0, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wq7ge"]
+atlas = ExtResource("3_3i3u3")
+region = Rect2(0, 0, 512, 512)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_y00b8"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_66uld")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wq7ge")
+}],
+"loop": 1,
+"name": &"left",
+"speed": 5.0
+}]
 
 [node name="Cat" type="StaticBody2D" unique_id=13180464]
 script = ExtResource("1_ihc2s")
@@ -12,7 +40,7 @@ script = ExtResource("1_ihc2s")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1551958849]
 shape = SubResource("RectangleShape2D_y00b8")
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=825495348]
+[node name="Sprite2D" type="AnimatedSprite2D" parent="." unique_id=1097541437]
 position = Vector2(0, 4)
 scale = Vector2(0.111328125, 0.111328125)
-texture = ExtResource("2_ihc2s")
+sprite_frames = SubResource("SpriteFrames_y00b8")
