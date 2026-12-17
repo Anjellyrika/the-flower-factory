@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://biir06cehadjy"]
+
+[ext_resource type="Script" uid="uid://bc7iivp71f81x" path="res://entity/bonus_animal.gd" id="1_gw7a7"]
+[ext_resource type="Texture2D" uid="uid://c7gfy1ilibqv0" path="res://assets/art/rock4round.png" id="2_mddx4"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c4w7n"]
+atlas = ExtResource("2_mddx4")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_y00b8"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c4w7n")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="Walter" type="Node2D" unique_id=1309364010]
+script = ExtResource("1_gw7a7")
+metadata/_custom_type_script = "uid://bc7iivp71f81x"
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=606712969]
+sprite_frames = SubResource("SpriteFrames_y00b8")

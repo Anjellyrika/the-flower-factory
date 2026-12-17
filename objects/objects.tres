@@ -12,7 +12,7 @@
 [ext_resource type="PackedScene" path="res://objects/channels/t_pipe.tscn" id="10_t_pipe"]
 [ext_resource type="PackedScene" path="res://objects/channels/cross_pipe.tscn" id="11_cross_pipe"]
 [ext_resource type="PackedScene" uid="uid://cr05b8c8t7xwx" path="res://objects/obstacles/weeds.tscn" id="11_w7wag"]
-[ext_resource type="PackedScene" path="res://objects/map_tiles/flower_bud.tscn" id="12_bud"]
+[ext_resource type="PackedScene" uid="uid://cb2sa6no42mt3" path="res://objects/map_tiles/flower_bud.tscn" id="12_bud"]
 
 [sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_hyp3v"]
 resource_name = "channels"

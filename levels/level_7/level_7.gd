@@ -2,6 +2,8 @@ extends Node2D
 
 const Choice = AnimalFriends.SeedPacketChoices
 
+var DIALOGUE := preload("res://level7.dialogue")
+
 func _enter_tree() -> void:
 	var choice = AnimalFriends.seedpacket_choice
 	assert(choice != Choice.NONE, "No choice made in Level 4.")
@@ -26,14 +28,10 @@ func _ready() -> void:
 	await fade_in_tween.finished
 	await get_tree().create_timer(0.5).timeout
 	
-	DialogueManager.show_dialogue_balloon(load("res://level7.dialogue"), 'start')
-	#match AnimalFriends.seedpacket_choice:
-		#AnimalFriends.SeedPacketChoices.OLD_BENCH:
-			#pass
-		#AnimalFriends.SeedPacketChoices.ROCK_PATH:
-			#pass
-		#_:
-			#push_error("No choice made in Level 4.")
+	DialogueManager.show_dialogue_balloon(DIALOGUE, 'start')
 
 func _on_continue_pressed() -> void:
+	if 'WALTER' in AnimalFriends.unlocked:
+		DialogueManager.show_dialogue_balloon(DIALOGUE, 'walter_bonus')
+		await DialogueManager.dialogue_ended
 	get_tree().change_scene_to_file("res://menus/end-menu/end-menu.tscn")

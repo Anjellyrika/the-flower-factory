@@ -35,3 +35,17 @@ Diwa: Time to finish my remaining work. These new flower buds must be watered.
 Diwa: Then I can finally relax and play with my friends.
 
 => END
+
+~ walter_bonus
+
+Diwa: And with that, my work is done...
+
+do SfxPlayer.play(load("res://assets/sounds/woof3.mp3"), -8, 1.15)
+
+???: Wuf...
+
+do SfxPlayer.play_random_bark()
+
+Diwa: Woof?
+
+=> END
