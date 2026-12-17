@@ -45,8 +45,10 @@ func play_shake_sound() -> void:
 func _on_continue_pressed() -> void:
 	$CanvasLayer/Continue.hide()
 	
-	DialogueManager.show_dialogue_balloon(DIALOGUE, 'walter_second_chance')
-	await DialogueManager.dialogue_ended
+	if 'BAT' in AnimalFriends.unlocked and 'WALTER' not in AnimalFriends.unlocked:
+		DialogueManager.show_dialogue_balloon(DIALOGUE, 'walter_second_chance')
+		await DialogueManager.dialogue_ended
+		AnimalFriends.unlock_animal("WALTER")
 	
 	var fade_to_black_tween := create_tween()
 	fade_to_black_tween.tween_property($CanvasLayer/NightFilter, "color", Color.BLACK, 1.5)
