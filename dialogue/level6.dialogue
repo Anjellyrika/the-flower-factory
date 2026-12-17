@@ -24,6 +24,7 @@ Diwa: Not at all. Please make yourself at home.
 
 ~ walter_second_chance
 Ginto: Hmm.
+do SfxPlayer.play_random_bark()
 Diwa: What is it?
 Ginto: I thought I saw someone over the fence, but they quickly scurried away.
 Diwa: Woof. I must investigate tomorrow. Good night, Ginto!

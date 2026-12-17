@@ -1,0 +1,37 @@
+~ start
+
+do SfxPlayer.play_random_bark()
+
+Diwa: The seeds I planted have sprouted!
+
+if AnimalFriends.seedpacket_choice == 1: # Old Bench
+	Diwa: Woof? Could it be...?
+	Goose: Long time no see, Diwa! Honk!!
+	Diwa: My friends! You've returned!
+	Bunny: We're sorry for leaving.
+	Diwa: No, I never should have left the garden...Gramps would have wanted me to stay and protect it.
+	Cat: And you did a good job... Purr...
+
+if AnimalFriends.seedpacket_choice == 2: # Rock Path
+	Diwa: Arf? Newcomers?
+	Sunbird: The flowers you're growing here have the sweetest nectar!
+	Tuko: And their scent... I could doze off on these rocks for days...
+	Snake: I hope it'ssss fine if we sssstay?
+	Diwa: Yes! It's no problem! I'm very glad you enjoy it here.
+	Diwa: My name is Diwa. Let's be the best of friends!
+
+Diwa: ...
+
+Diwa: I'm so happy... My hard work has bloomed into a beautiful home.
+
+Diwa: Gramps... I hope you're proud of me.
+
+do wait(1.5)
+
+do SfxPlayer.play_random_bark()
+
+Diwa: Time to finish my remaining work. These new flower buds must be watered.
+
+Diwa: Then I can finally relax and play with my friends.
+
+=> END
