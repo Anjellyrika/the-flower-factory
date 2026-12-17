@@ -1,14 +1,16 @@
 extends Control
 
-@onready var _cat: Sprite2D = $Container/Cat
+@onready var main_animals = $CenterContainer/VBoxContainer/Main
+@onready var side_animals = $CenterContainer/VBoxContainer/Side
 
 
 func _ready() -> void:
-	if "CAT" in AnimalFriends.unlocked:
-		_cat.modulate = Color.WHITE
-	DialogueManager.show_dialogue_balloon(load("res://dialogue/gameover.dialogue"), "start")
-	if "DUCK" in AnimalFriends.unlocked:
-		print('unlocked Pan') # TODO: Change to proper dialogue
+	for container in [main_animals, side_animals]:
+		for button in container.get_children():
+			if button is TextureButton:
+				button.disabled = not AnimalFriends.is_unlocked(button.name)
+				if button.disabled:
+					button.self_modulate = Color(0, 0, 0, 0.5)
 
 func _on_quit_pressed() -> void:
 	get_tree().quit()
