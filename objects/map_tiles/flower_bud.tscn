@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://cb2sa6no42mt3"]
+
+[ext_resource type="PackedScene" uid="uid://bujs6sy76cj3a" path="res://objects/map_tiles/flower.tscn" id="1_base"]
+[ext_resource type="Texture2D" uid="uid://n46m2nqapn1u" path="res://assets/art/flower.png" id="2_flower"]
+[ext_resource type="Script" uid="uid://c8cy4wp318u3g" path="res://objects/map_tiles/flower_bud_sprite.gd" id="3_size"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_bud"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_flower")
+}],
+"loop": 1,
+"name": &"bloom",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_flower")
+}],
+"loop": 1,
+"name": &"wilt",
+"speed": 5.0
+}]
+
+[node name="FlowerBud" unique_id=1107669949 instance=ExtResource("1_base")]
+
+[node name="AnimatedSprite2D" parent="." index="1" unique_id=441601709]
+sprite_frames = SubResource("SpriteFrames_bud")
+animation = &"wilt"
+script = ExtResource("3_size")
