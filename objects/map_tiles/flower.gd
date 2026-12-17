@@ -5,6 +5,8 @@ extends WaterReceiver
 
 signal bloomed
 
+@export var start_bloomed := false
+
 @onready var sfx_player: AudioStreamPlayer2D = $SFX
 @onready var animated_sprite: AnimatedSprite2D = $AnimatedSprite2D
 
@@ -12,7 +14,8 @@ var is_bloomed := false
 
 
 func _ready() -> void:
-	animated_sprite.play('wilt')
+	is_bloomed = start_bloomed
+	animated_sprite.play("bloom" if is_bloomed else "wilt")
 
 
 # Watered flowers stay in bloom
