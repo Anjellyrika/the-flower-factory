@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://b3veofpqyqhcw"]
 
-[ext_resource type="Script" uid="uid://bc7iivp71f81x" path="res://entity/bonus_animal.gd" id="1_prib0"]
+[ext_resource type="Script" uid="uid://smqdrvwxby5k" path="res://entity/duck.gd" id="1_prib0"]
 [ext_resource type="Texture2D" uid="uid://dffck4dde6ngb" path="res://assets/art/rock5spiky.png" id="1_qkkmr"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_prib0"]

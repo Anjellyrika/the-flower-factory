@@ -2,10 +2,14 @@ extends WaterReceiver
 
 signal tree_watered
 
-@onready var sprite_state = $AnimatedSprite2D
+@export var sprite_state: String = 'left'
 
 # Remember watered state so rewatering doesn't retrigger the bonus
 var is_watered = false
+
+
+func _ready() -> void:
+	$AnimatedSprite2D.play(sprite_state)
 
 
 func set_watered(value: bool) -> void:

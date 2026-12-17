@@ -5,7 +5,7 @@ extends Node2D
 @export var exit_offset := Vector2.ZERO
 @export var exit_animation: StringName = &"default"
 
-@onready var sprite: AnimatedSprite2D = $Sprite2D
+@onready var sprite: AnimatedSprite2D = $AnimatedSprite2D
 
 var original_position: Vector2
 
