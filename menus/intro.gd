@@ -71,5 +71,4 @@ func _finish_transition() -> void:
 
 
 func _on_skip_pressed() -> void:
-	print("skip")
 	finish_intro()

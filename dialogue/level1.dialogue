@@ -67,6 +67,20 @@ Diwa: I’ll have to find a way around this rock, somehow.
 
 => END
 
+~ weeds_cleared
+
+do SfxPlayer.play_random_bark()
+
+Diwa: These weeds have gone out of control! Glad I was able to clear them.
+
+Diwa: Woof... There was a hole in the fence behind those weeds.
+
+Diwa: This was the gap I squeezed through, many years ago. I'm much too big to fit in it now.
+
+Diwa: How time flies.
+
+=> END
+
 ~ level1_complete
 #(After dawg revitalizes the flower)
 

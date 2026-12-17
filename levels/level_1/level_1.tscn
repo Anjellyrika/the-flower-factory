@@ -82,5 +82,6 @@ zoom = Vector2(1.5, 1.5)
 [node name="Continue" parent="UI" unique_id=194164729 node_paths=PackedStringArray("water_system") instance=ExtResource("8_j48du")]
 water_system = NodePath("../../WaterSystem")
 
+[connection signal="all_weeds_cleared" from="WaterSystem" to="." method="_on_all_weeds_cleared"]
 [connection signal="level_completed" from="WaterSystem" to="." method="_on_water_system_level_completed"]
 [connection signal="pressed" from="UI/Continue" to="." method="_on_continue_pressed"]

@@ -2,6 +2,7 @@ class_name WaterSystem
 extends Node
 
 signal level_completed
+signal all_weeds_cleared
 
 const SPLASH_SCENE := preload("res://objects/map_tiles/splash.tscn")
 
@@ -54,6 +55,8 @@ func get_receiver_at(cell: Vector2i) -> WaterReceiver:
 
 func _on_weeds_pulled(cell: Vector2i) -> void:
 	_weed_cells.erase(cell)
+	if _weed_cells.is_empty():
+		all_weeds_cleared.emit()
 	update_water_flow()
 
 
