@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://d1sf8rvjrxwo"
-path="res://.godot/imported/branch.png-d632bb67efffd55c2066e80f6a4fcf94.ctex"
+uid="uid://dbld838eiopnw"
+path="res://.godot/imported/log.png-b072f5cd5e86bb4b5c2c5b0696429e94.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/branch.png"
-dest_files=["res://.godot/imported/branch.png-d632bb67efffd55c2066e80f6a4fcf94.ctex"]
+source_file="res://assets/art/log.png"
+dest_files=["res://.godot/imported/log.png-b072f5cd5e86bb4b5c2c5b0696429e94.ctex"]
 
 [params]
 

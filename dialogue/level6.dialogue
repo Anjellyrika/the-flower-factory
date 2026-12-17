@@ -1,0 +1,31 @@
+~ start
+
+do SfxPlayer.play_random_bark()
+
+Diwa: Woof, when did it get dark already?
+
+Diwa: I must have been working for longer than I thought.
+
+Diwa: I'll water these last flowers, then it's time for bed.
+
+=> END
+
+~ bat_bonus
+???: ...
+do SfxPlayer.play_random_bark()
+# (Tree shakes and bat appears)
+Diwa: Woof!! Who goes there?
+Bat?: Oh, sorry for scaring you. I had to try these delicious figs!
+Bat?: I hope you don't mind if I roost here for the night.
+Diwa: Not at all. Please make yourself at home.
+#TODO: Continue dialogue with Ginto
+# Mention that Ginto is a huge huge bat
+=> END
+
+~ walter_second_chance
+Ginto: Hmm.
+Diwa: What is it?
+Ginto: I thought I saw someone over the fence, but they quickly scurried away.
+Diwa: Woof. I must investigate tomorrow. Good night, Ginto!
+#TODO: Improve dialogue
+=> END

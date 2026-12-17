@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=18
+type="Resource"
+uid="uid://cs6f727f5j441"
+path="res://.godot/imported/level6.dialogue-89b40e1d450572112bfae89a08000ed6.tres"
+
+[deps]
+
+source_file="res://dialogue/level6.dialogue"
+dest_files=["res://.godot/imported/level6.dialogue-89b40e1d450572112bfae89a08000ed6.tres"]
+
+[params]
+
+defaults=true

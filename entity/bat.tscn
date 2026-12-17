@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://qfbqiytoa8ob"]
+
+[ext_resource type="Texture2D" uid="uid://docmppejoript" path="res://assets/art/rock2cracked.png" id="1_1btlb"]
+[ext_resource type="Script" uid="uid://bc7iivp71f81x" path="res://entity/bonus_animal.gd" id="1_nm1ha"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nm1ha"]
+atlas = ExtResource("1_1btlb")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_y00b8"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nm1ha")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="Bat" type="Node2D" unique_id=75741230]
+script = ExtResource("1_nm1ha")
+metadata/_custom_type_script = "uid://bc7iivp71f81x"
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1710069865]
+sprite_frames = SubResource("SpriteFrames_y00b8")
