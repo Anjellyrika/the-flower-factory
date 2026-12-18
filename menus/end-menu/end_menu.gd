@@ -1,5 +1,7 @@
 extends Control
 
+var DIALOGUE := preload("res://dialogue/gameover.dialogue")
+
 @onready var main_animals = $CenterContainer/VBoxContainer/Main
 @onready var side_animals = $CenterContainer/VBoxContainer/Side
 
@@ -14,3 +16,43 @@ func _ready() -> void:
 
 func _on_quit_pressed() -> void:
 	get_tree().quit()
+
+
+func _on_julia_pressed() -> void:
+	DialogueManager.show_dialogue_balloon(DIALOGUE, "julia")
+
+
+func _on_pan_pressed() -> void:
+	DialogueManager.show_dialogue_balloon(DIALOGUE, "pan")
+
+
+func _on_ginto_pressed() -> void:
+	DialogueManager.show_dialogue_balloon(DIALOGUE, "ginto")
+
+
+func _on_walter_pressed() -> void:
+	DialogueManager.show_dialogue_balloon(DIALOGUE, "walter")
+
+
+func _on_tuko_pressed() -> void:
+	DialogueManager.show_dialogue_balloon(DIALOGUE, "tuko")
+
+
+func _on_snake_pressed() -> void:
+	DialogueManager.show_dialogue_balloon(DIALOGUE, "snake")
+
+
+func _on_sunbird_pressed() -> void:
+	DialogueManager.show_dialogue_balloon(DIALOGUE, "sunbird")
+
+
+func _on_cat_pressed() -> void:
+	DialogueManager.show_dialogue_balloon(DIALOGUE, "cat")
+
+
+func _on_goose_pressed() -> void:
+	DialogueManager.show_dialogue_balloon(DIALOGUE, "goose")
+
+
+func _on_bunny_pressed() -> void:
+	DialogueManager.show_dialogue_balloon(DIALOGUE, "bunny")

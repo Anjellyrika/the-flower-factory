@@ -1,9 +1,51 @@
-~ start
-Game: Congratulations! You've saved the garden for now! Thank you for taking care of it.
+~ julia
+Julia: Julia is a rescued tortoiseshell cat known for her sociable and playful personality. She loves running around and playing hide-and-seek with her feline friends!
+Julia: Meet the real Julia: https://paws.org.ph/julia/
+=> END
 
-Game: You have unlocked the following animal companions...
+~ pan
+Pan: Pan is based on the Philippine duck (Anas luzonica), a large dabbling duck found only in the Philippines.
+Pan: Also known locally as "papan", this species was reclassified from Vulnerable to Least Concern on the IUCN Red List in 2025.
+Pan: Let's keep protecting our wetlands so ducks like Pan continue to thrive!
+=> END
 
-if 'CAT' in AnimalFriends.unlocked:
-	Game: You met Julia! She is actually based on a real shelter cat at PAWS.
-	Game: If you are interested in meeting her, you may do so at the following link: https://paws.org.ph/julia/
+~ ginto
+Ginto: Ginto is based on the giant golden-crowned flying fox (Acerodon jubatus), an endangered bat found only in the Philippines.
+Ginto: It is one of the largest bats in the world with a wingspan of about 5 feet!
+Ginto: They also love figs! By spreading seeds, these gentle giants help our forests grow.
+=> END
+
+~ walter
+Walter White: Walter White was rescued before he was even born! His mother was rescued from the UP campus while pregnant and malnourished. Naturally shy, Walter takes a little time to warm up to new friends.
+Walter White: Meet the real Walter White: https://paws.org.ph/walter-white/
+=> END
+
+~ tuko
+Tuko: The tokay gecko (Gekko gecko) is called "tuko" for the sound that it makes.
+Tuko: It is one of the largest species of gecko, reaching up to 16 inches long!
+=> END
+
+~ snake
+Snake: The Luzon shrub snake (Oxyrhabdium leporinum leporinum) is found only in the Philippines.
+Snake: It is a nonvenomous species, burrowing in forests and feeding on worms.
+=> END
+
+~ sunbird
+Sunbird: The garden sunbird (Cinnyris jugularis) is a colorful little bird that has adapted well to human environments.
+Sunbird: Its long, curved beak helps it reach the sweet nectar hidden deep inside flowers.
+=> END
+
+~ cat
+Cat: The cat (Felis catus) is a small, domesticated, carnivorous mammal, and an excellent hunter.
+Cat: But this one loves sleeping a bit too much!
+=> END
+
+~ goose
+Goose: Geese are large waterbirds, generally larger than ducks.
+Goose: They enjoy grazing on grass. Looks like Diwa got himself a new lawn mower!
+=> END
+
+~ bunny
+Bunny: Bunnies are small mammals in the family Leporidae.
+Bunny: Fun fact: When bunnies leap and twist their bodies in mid-air out of happiness or excitement, it's called a "binky"!
 => END

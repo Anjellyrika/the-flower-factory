@@ -52,7 +52,7 @@ offset_left = 48.0
 offset_top = 127.0
 offset_right = 917.0
 offset_bottom = 176.0
-text = "And you met a lot of animal friends. Click to learn more info!"
+text = "You met a lot of friends along the way. Click to learn more!"
 label_settings = SubResource("LabelSettings_3xv4o")
 
 [node name="CenterContainer" type="CenterContainer" parent="." unique_id=999391679]
@@ -66,15 +66,18 @@ grow_vertical = 2
 
 [node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer" unique_id=937336850]
 layout_mode = 2
+theme_override_constants/separation = 12
 alignment = 1
 
 [node name="Main" type="HBoxContainer" parent="CenterContainer/VBoxContainer" unique_id=1430808664]
 layout_mode = 2
+theme_override_constants/separation = 16
 alignment = 1
 
 [node name="Julia" type="TextureButton" parent="CenterContainer/VBoxContainer/Main" unique_id=780471735]
 custom_minimum_size = Vector2(160, 160)
 layout_mode = 2
+mouse_default_cursor_shape = 2
 texture_normal = ExtResource("4_3b4eg")
 texture_disabled = ExtResource("4_3b4eg")
 ignore_texture_size = true
@@ -83,6 +86,7 @@ stretch_mode = 4
 [node name="Pan" type="TextureButton" parent="CenterContainer/VBoxContainer/Main" unique_id=1371073820]
 custom_minimum_size = Vector2(160, 160)
 layout_mode = 2
+mouse_default_cursor_shape = 2
 texture_normal = ExtResource("5_l8w33")
 texture_disabled = ExtResource("5_l8w33")
 ignore_texture_size = true
@@ -91,6 +95,7 @@ stretch_mode = 4
 [node name="Ginto" type="TextureButton" parent="CenterContainer/VBoxContainer/Main" unique_id=671274861]
 custom_minimum_size = Vector2(160, 160)
 layout_mode = 2
+mouse_default_cursor_shape = 2
 texture_normal = ExtResource("5_l8w33")
 texture_disabled = ExtResource("5_l8w33")
 ignore_texture_size = true
@@ -99,6 +104,7 @@ stretch_mode = 4
 [node name="Walter" type="TextureButton" parent="CenterContainer/VBoxContainer/Main" unique_id=1210497072]
 custom_minimum_size = Vector2(160, 160)
 layout_mode = 2
+mouse_default_cursor_shape = 2
 texture_normal = ExtResource("5_l8w33")
 texture_disabled = ExtResource("5_l8w33")
 ignore_texture_size = true
@@ -106,11 +112,13 @@ stretch_mode = 4
 
 [node name="Side" type="HBoxContainer" parent="CenterContainer/VBoxContainer" unique_id=1637060066]
 layout_mode = 2
+theme_override_constants/separation = 10
 alignment = 1
 
 [node name="Tuko" type="TextureButton" parent="CenterContainer/VBoxContainer/Side" unique_id=775312142]
 custom_minimum_size = Vector2(140, 140)
 layout_mode = 2
+mouse_default_cursor_shape = 2
 texture_normal = ExtResource("6_5wqft")
 texture_disabled = ExtResource("6_5wqft")
 ignore_texture_size = true
@@ -119,6 +127,7 @@ stretch_mode = 4
 [node name="Snake" type="TextureButton" parent="CenterContainer/VBoxContainer/Side" unique_id=1817801504]
 custom_minimum_size = Vector2(140, 140)
 layout_mode = 2
+mouse_default_cursor_shape = 2
 texture_normal = ExtResource("7_1oxmp")
 texture_disabled = ExtResource("7_1oxmp")
 ignore_texture_size = true
@@ -127,6 +136,7 @@ stretch_mode = 4
 [node name="Sunbird" type="TextureButton" parent="CenterContainer/VBoxContainer/Side" unique_id=839478342]
 custom_minimum_size = Vector2(140, 140)
 layout_mode = 2
+mouse_default_cursor_shape = 2
 texture_normal = ExtResource("8_odcir")
 texture_disabled = ExtResource("8_odcir")
 ignore_texture_size = true
@@ -135,6 +145,7 @@ stretch_mode = 4
 [node name="Cat" type="TextureButton" parent="CenterContainer/VBoxContainer/Side" unique_id=1477628151]
 custom_minimum_size = Vector2(140, 140)
 layout_mode = 2
+mouse_default_cursor_shape = 2
 texture_normal = ExtResource("9_5yc03")
 texture_disabled = ExtResource("9_5yc03")
 ignore_texture_size = true
@@ -143,6 +154,7 @@ stretch_mode = 4
 [node name="Goose" type="TextureButton" parent="CenterContainer/VBoxContainer/Side" unique_id=169687047]
 custom_minimum_size = Vector2(140, 140)
 layout_mode = 2
+mouse_default_cursor_shape = 2
 texture_normal = ExtResource("10_6tkgo")
 texture_disabled = ExtResource("10_6tkgo")
 ignore_texture_size = true
@@ -151,6 +163,7 @@ stretch_mode = 4
 [node name="Bunny" type="TextureButton" parent="CenterContainer/VBoxContainer/Side" unique_id=1857320197]
 custom_minimum_size = Vector2(140, 140)
 layout_mode = 2
+mouse_default_cursor_shape = 2
 texture_normal = ExtResource("11_o1m0r")
 texture_disabled = ExtResource("11_o1m0r")
 ignore_texture_size = true
@@ -162,8 +175,19 @@ offset_left = 714.0
 offset_top = 494.0
 offset_right = 903.0
 offset_bottom = 582.0
+mouse_default_cursor_shape = 2
 theme_override_fonts/font = ExtResource("3_l8w33")
 theme_override_font_sizes/font_size = 64
 text = "Quit"
 
+[connection signal="pressed" from="CenterContainer/VBoxContainer/Main/Julia" to="." method="_on_julia_pressed"]
+[connection signal="pressed" from="CenterContainer/VBoxContainer/Main/Pan" to="." method="_on_pan_pressed"]
+[connection signal="pressed" from="CenterContainer/VBoxContainer/Main/Ginto" to="." method="_on_ginto_pressed"]
+[connection signal="pressed" from="CenterContainer/VBoxContainer/Main/Walter" to="." method="_on_walter_pressed"]
+[connection signal="pressed" from="CenterContainer/VBoxContainer/Side/Tuko" to="." method="_on_tuko_pressed"]
+[connection signal="pressed" from="CenterContainer/VBoxContainer/Side/Snake" to="." method="_on_snake_pressed"]
+[connection signal="pressed" from="CenterContainer/VBoxContainer/Side/Sunbird" to="." method="_on_sunbird_pressed"]
+[connection signal="pressed" from="CenterContainer/VBoxContainer/Side/Cat" to="." method="_on_cat_pressed"]
+[connection signal="pressed" from="CenterContainer/VBoxContainer/Side/Goose" to="." method="_on_goose_pressed"]
+[connection signal="pressed" from="CenterContainer/VBoxContainer/Side/Bunny" to="." method="_on_bunny_pressed"]
 [connection signal="pressed" from="Quit" to="." method="_on_quit_pressed"]
