@@ -14,7 +14,12 @@ Diwa: But that poor tree is surrounded by weeds...I have to help it too.
 ???: Quack!
 
 do SfxPlayer.play_random_bark()
+
 Diwa: Woof?
-#TODO: Continue dialogue with Pan
-# Pan mentions newly watered birdbath as reason for arriving
+
+# If Pan is unlocked, he can cross the flooded area to change the
+# pressure of a hose in the middle to make the puzzle easier.
+# Pan unlock requirement is watering a birdbath in Level 3
+# Pan mentions newly watered birdbath as reason for visiting.
+
 => END

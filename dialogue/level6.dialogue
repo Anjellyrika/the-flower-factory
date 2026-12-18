@@ -13,20 +13,33 @@ Diwa: I'll water these last flowers, then it's time for bed.
 ~ bat_bonus
 ???: ...
 do SfxPlayer.play_random_bark()
-# (Tree shakes and bat appears)
+# Tree shakes and bat appears hanging upside down
+
 Diwa: Woof!! Who goes there?
+
 Bat?: Oh, sorry for scaring you. I had to try these delicious figs!
+
 Bat?: I hope you don't mind if I roost here for the night.
+
 Diwa: Not at all. Please make yourself at home.
-#TODO: Continue dialogue with Ginto
+
+# Improve dialogue idk this is so nothingburger rn HHDJHDS
+# Ginto unlock requirement is watering a tree in Level 5
 # Mention that Ginto is a huge huge bat
 => END
 
 ~ walter_second_chance
+
 Ginto: Hmm.
+
 do SfxPlayer.play_random_bark()
+
 Diwa: What is it?
-Ginto: I thought I saw someone over the fence, but they quickly scurried away.
-Diwa: Woof. I must investigate tomorrow. Good night, Ginto!
-#TODO: Improve dialogue
+
+Ginto: I thought I saw someone over the fence. A small figure...but they quickly scurried away.
+
+Diwa: Woof. That is strange. I must investigate tomorrow. For now, have a good night, Ginto!
+
+Ginto: Good night, Diwa.
+
 => END
