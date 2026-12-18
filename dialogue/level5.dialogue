@@ -15,11 +15,38 @@ Diwa: But that poor tree is surrounded by weeds...I have to help it too.
 
 do SfxPlayer.play_random_bark()
 
-Diwa: Woof?
+Diwa: Woof...?
 
-# If Pan is unlocked, he can cross the flooded area to change the
-# pressure of a hose in the middle to make the puzzle easier.
-# Pan unlock requirement is watering a birdbath in Level 3
-# Pan mentions newly watered birdbath as reason for visiting.
+???: Hi, doggy!
+
+Diwa: Hello there. You’re a... Um...?
+
+???: Am duck, quack! 
+
+Diwa: Oh, duck! Sorry, all of this garden work has been tiring me out.
+
+???: Is all good, quack.
+
+???: Saw you water that birdbath earlier, quack. Very much a miracle on a hot day like this!
+
+???: Can take cool bath now thanks to doggy~
+
+Diwa: Glad I could help. Though... I do have a name.
+
+???: Oop. Sorry, quack.
+
+Pan: Am Pan! You?
+
+Diwa: I’m Diwa.
+
+Pan: Nice to meetcha, Diwa.
+
+Pan: ‘Fore I go though, let me help you out. Can tell you can’t swim.
+
+Diwa: Haha... Yeah, I can’t.
+
+Pan: All good. I can tell you need to fiddle the hose in the middle a bit. Leave it to me, Diwa.
+
+Diwa: Thanks a lot, Pan.
 
 => END
