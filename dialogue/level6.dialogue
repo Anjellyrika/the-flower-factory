@@ -17,15 +17,46 @@ do SfxPlayer.play_random_bark()
 
 Diwa: Woof!! Who goes there?
 
+...
+
+Diwa: Woof! Come out!
+
+...
+
+???: Oh... were you talking to me?
+
 Bat?: Oh, sorry for scaring you. I had to try these delicious figs!
 
 Bat?: I hope you don't mind if I roost here for the night.
 
-Diwa: Not at all. Please make yourself at home.
+Diwa: Not at all. Please make yourself at home!
 
-# Improve dialogue idk this is so nothingburger rn HHDJHDS
-# Ginto unlock requirement is watering a tree in Level 5
-# Mention that Ginto is a huge huge bat
+Bat?: By the way, aren’t you worried about how big I am?
+
+Diwa: Uh... Just a little bit.
+ 
+Diwa: But as long as you don’t mean any harm, I don’t mind your size.
+
+Bat?: Coooool. Now, excuse me as I savour these amazing figs. Om nom nom...
+
+Diwa: ...
+
+Bat?: Whew! That hits the spot.
+
+Diwa: Wow, I’m glad...
+
+Ginto: Oh! Pleasure to meet you Glad! Name’s Ginto.
+
+Diwa: Nice to meet you, Ginto. Though... I’m actually Diwa.
+
+Ginto: Ohhhh alright, oops. Sorry bud.
+
+Diwa: It’s alright. 
+
+Ginto: If you need a wing or two with this garden thing you’re doing, you know who to call. 
+
+Ginto: As long as you have enough figs as payment that is. Heh, just kidding.
+
 => END
 
 ~ walter_second_chance
@@ -36,7 +67,7 @@ do SfxPlayer.play_random_bark()
 
 Diwa: What is it?
 
-Ginto: I thought I saw someone over the fence. A small figure...but they quickly scurried away.
+Ginto: I thought I saw someone over the fence. Small figure...but they quickly scurried away.
 
 Diwa: Woof. That is strange. I must investigate tomorrow. For now, have a good night, Ginto!
 
