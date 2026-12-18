@@ -7,6 +7,7 @@ var DIALOGUE := preload("res://dialogue/gameover.dialogue")
 
 
 func _ready() -> void:
+	$MusicPlayer.play()
 	for container in [main_animals, side_animals]:
 		for button in container.get_children():
 			if button is TextureButton:
@@ -14,8 +15,11 @@ func _ready() -> void:
 				if button.disabled:
 					button.self_modulate = Color(0, 0, 0, 0.5)
 
+
 func _on_quit_pressed() -> void:
-	get_tree().quit()
+	AnimalFriends.unlocked.clear()
+	AnimalFriends.seedpacket_choice = AnimalFriends.SeedPacketChoices.NONE
+	get_tree().change_scene_to_file("res://menus/main-menu/main-menu.tscn")
 
 
 func _on_julia_pressed() -> void:
