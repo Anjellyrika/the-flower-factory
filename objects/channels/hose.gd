@@ -7,6 +7,13 @@ const HOSE_UP: AudioStream = preload("res://assets/sounds/hose_up.wav")
 const HOSE_DOWN: AudioStream = preload("res://assets/sounds/hose_down_trimmed.wav")
 const DIRECTION_FRAMES: SpriteFrames = preload("res://objects/channels/hose_frames.tres")
 
+const SPOUT_OFFSETS := {
+	Vector2i.LEFT: Vector2(-18, -20),
+	Vector2i.RIGHT: Vector2(18, -20),
+	Vector2i.UP: Vector2(0, -26),
+	Vector2i.DOWN: Vector2(0, 26),
+}
+
 @export_range(2, 4, 1) var distance := 2
 @export var play_tutorial: bool = false
 
@@ -78,12 +85,16 @@ func _update_trajectory() -> void:
 	trajectory.rotation = -rotation
 	trajectory.clear_points()
 
-	var direction := Vector2(get_output_direction())
-	var target := direction * distance * 64.0
+	var direction := get_output_direction()
+	var origin: Vector2 = SPOUT_OFFSETS[direction]
+	var target := Vector2(direction) * distance * 64.0
 	var height := 48.0 if direction.x != 0 else 0.0
 
 	for i in range(21):
 		var t := i / 20.0
-		var point := target * t
+		var point := origin.lerp(target, t)
 		point.y -= 4.0 * height * t * (1.0 - t)
 		trajectory.add_point(point)
+
+	$Trajectory/Water.points = trajectory.points
+	$Trajectory/Highlight.points = trajectory.points

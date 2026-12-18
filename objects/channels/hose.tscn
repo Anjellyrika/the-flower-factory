@@ -12,10 +12,27 @@ script = ExtResource("1_wwfbs")
 
 [node name="Trajectory" type="Line2D" parent="." unique_id=1992350121]
 visible = false
+modulate = Color(1, 1, 1, 0.6)
 z_index = 999
 z_as_relative = false
+width = 7.0
+default_color = Color(0.34509804, 0.51764706, 0.9254902, 1)
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="Water" type="Line2D" parent="Trajectory"]
 width = 5.0
-default_color = Color(0.21568628, 0.8745098, 0.8627451, 0.5019608)
+default_color = Color(0.5294118, 0.7490196, 0.99215686, 1)
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="Highlight" type="Line2D" parent="Trajectory"]
+width = 2.0
+default_color = Color(0.7647059, 0.8745098, 0.99607843, 1)
+begin_cap_mode = 2
+end_cap_mode = 2
 antialiased = true
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=370143884]
